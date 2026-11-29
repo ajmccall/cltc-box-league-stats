@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T14:57:26.545Z",
+  "generatedAt": "2026-11-29T14:56:35.964Z",
   "includedRoundCount": 22,
   "excludedRoundCount": 7,
   "excludedRounds": [
@@ -4528,8 +4528,8 @@
       "name": "Arshad Munir",
       "totalRounds": 10,
       "totalWins": 15,
-      "totalLosses": 28,
-      "winRate": 0.349,
+      "totalLosses": 29,
+      "winRate": 0.341,
       "promotions": 3,
       "relegations": 2,
       "stayed": 4,
@@ -4572,8 +4572,8 @@
           "pointsAgainst": 36
         }
       ],
-      "tennisPointsFor": 261,
-      "tennisPointsAgainst": 384,
+      "tennisPointsFor": 266,
+      "tennisPointsAgainst": 394,
       "timeline": [
         {
           "eventId": 1,
@@ -5122,12 +5122,20 @@
           "groupNumber": 4,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 5,
+          "position": 4,
           "wins": 2,
-          "losses": 1,
-          "leaguePoints": 20,
+          "losses": 2,
+          "leaguePoints": 25,
           "leaguePointsAgainst": null,
           "matchups": [
+            {
+              "opponentId": 28,
+              "opponentName": "Warren Williamson",
+              "outcome": "loss",
+              "pointsFor": 5,
+              "pointsAgainst": 10,
+              "scoreText": "5-10"
+            },
             {
               "opponentId": 30,
               "opponentName": "Peter Walsh",
@@ -11806,7 +11814,7 @@
           "groupNumber": 4,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 4,
+          "position": 5,
           "wins": 1,
           "losses": 3,
           "leaguePoints": 23,
@@ -26649,7 +26657,7 @@
           "groupNumber": 4,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 7,
+          "position": 8,
           "wins": 1,
           "losses": 0,
           "leaguePoints": 13,
@@ -38897,7 +38905,7 @@
           "groupNumber": 4,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 6,
+          "position": 7,
           "wins": 0,
           "losses": 5,
           "leaguePoints": 18,
@@ -40858,9 +40866,9 @@
       "playerId": 28,
       "name": "Warren Williamson",
       "totalRounds": 12,
-      "totalWins": 28,
+      "totalWins": 29,
       "totalLosses": 28,
-      "winRate": 0.5,
+      "winRate": 0.509,
       "promotions": 1,
       "relegations": 2,
       "stayed": 8,
@@ -40903,8 +40911,8 @@
           "pointsAgainst": 28
         }
       ],
-      "tennisPointsFor": 395,
-      "tennisPointsAgainst": 462,
+      "tennisPointsFor": 405,
+      "tennisPointsAgainst": 467,
       "timeline": [
         {
           "eventId": 1,
@@ -41621,12 +41629,20 @@
           "groupNumber": 4,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 8,
-          "wins": 1,
+          "position": 6,
+          "wins": 2,
           "losses": 0,
-          "leaguePoints": 8,
+          "leaguePoints": 18,
           "leaguePointsAgainst": null,
           "matchups": [
+            {
+              "opponentId": 66,
+              "opponentName": "Arshad Munir",
+              "outcome": "win",
+              "pointsFor": 10,
+              "pointsAgainst": 5,
+              "scoreText": "10-5"
+            },
             {
               "opponentId": 75,
               "opponentName": "Doreen Lam",
