@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:56:35.964Z",
+  "generatedAt": "2026-11-30T17:54:46.466Z",
   "includedRoundCount": 22,
   "excludedRoundCount": 7,
   "excludedRounds": [
@@ -7812,9 +7812,9 @@
       "playerId": 5,
       "name": "Chris Playle",
       "totalRounds": 13,
-      "totalWins": 18,
+      "totalWins": 19,
       "totalLosses": 16,
-      "winRate": 0.529,
+      "winRate": 0.543,
       "promotions": 1,
       "relegations": 2,
       "stayed": 8,
@@ -7857,8 +7857,8 @@
           "pointsAgainst": 17
         }
       ],
-      "tennisPointsFor": 247,
-      "tennisPointsAgainst": 271,
+      "tennisPointsFor": 259,
+      "tennisPointsAgainst": 274,
       "timeline": [
         {
           "eventId": 1,
@@ -8421,12 +8421,20 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 5,
-          "wins": 1,
+          "position": 3,
+          "wins": 2,
           "losses": 0,
-          "leaguePoints": 9,
+          "leaguePoints": 21,
           "leaguePointsAgainst": null,
           "matchups": [
+            {
+              "opponentId": 77,
+              "opponentName": "Wendy Bignold",
+              "outcome": "win",
+              "pointsFor": 12,
+              "pointsAgainst": 3,
+              "scoreText": "12-3"
+            },
             {
               "opponentId": 4,
               "opponentName": "Clive Coulson",
@@ -27402,7 +27410,7 @@
       "stayed": 7,
       "bestPosition": {
         "groupNumber": 2,
-        "position": 3,
+        "position": 5,
         "roundId": 32,
         "roundLabel": "Autumn 2026 - All The Leaves Are Brown | CLTC - Box Leagues",
         "roundStart": "8 Sep",
@@ -28141,7 +28149,7 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 3,
+          "position": 5,
           "wins": 1,
           "losses": 2,
           "leaguePoints": 20,
@@ -41666,8 +41674,8 @@
       "name": "Wendy Bignold",
       "totalRounds": 14,
       "totalWins": 51,
-      "totalLosses": 33,
-      "winRate": 0.607,
+      "totalLosses": 34,
+      "winRate": 0.6,
       "promotions": 3,
       "relegations": 0,
       "stayed": 9,
@@ -41710,8 +41718,8 @@
           "pointsAgainst": 8
         }
       ],
-      "tennisPointsFor": 721,
-      "tennisPointsAgainst": 536,
+      "tennisPointsFor": 724,
+      "tennisPointsAgainst": 548,
       "timeline": [
         {
           "eventId": 1,
@@ -42286,10 +42294,18 @@
           "withdrawn": false,
           "position": 4,
           "wins": 1,
-          "losses": 2,
-          "leaguePoints": 18,
+          "losses": 3,
+          "leaguePoints": 21,
           "leaguePointsAgainst": null,
           "matchups": [
+            {
+              "opponentId": 5,
+              "opponentName": "Chris Playle",
+              "outcome": "loss",
+              "pointsFor": 3,
+              "pointsAgainst": 12,
+              "scoreText": "3-12"
+            },
             {
               "opponentId": 38,
               "opponentName": "Sophie Boobbyer",
