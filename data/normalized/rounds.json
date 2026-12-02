@@ -1325,7 +1325,7 @@
       }
     ],
     "playerCount": 27,
-    "fetchedAt": "2026-11-30T17:53:01.293Z"
+    "fetchedAt": "2026-12-02T00:50:32.779Z"
   },
   {
     "eventId": 1,
@@ -3072,7 +3072,7 @@
       }
     ],
     "playerCount": 34,
-    "fetchedAt": "2026-11-30T17:52:41.111Z"
+    "fetchedAt": "2026-12-02T00:50:13.981Z"
   },
   {
     "eventId": 1,
@@ -4188,7 +4188,7 @@
       }
     ],
     "playerCount": 35,
-    "fetchedAt": "2026-11-30T17:52:16.520Z"
+    "fetchedAt": "2026-12-02T00:49:50.004Z"
   },
   {
     "eventId": 1,
@@ -5394,7 +5394,7 @@
       }
     ],
     "playerCount": 37,
-    "fetchedAt": "2026-11-30T17:51:52.583Z"
+    "fetchedAt": "2026-12-02T00:49:25.303Z"
   },
   {
     "eventId": 1,
@@ -6855,7 +6855,7 @@
       }
     ],
     "playerCount": 39,
-    "fetchedAt": "2026-11-30T17:51:27.429Z"
+    "fetchedAt": "2026-12-02T00:48:58.741Z"
   },
   {
     "eventId": 1,
@@ -7515,7 +7515,7 @@
       }
     ],
     "playerCount": 40,
-    "fetchedAt": "2026-11-30T17:51:00.098Z"
+    "fetchedAt": "2026-12-02T00:48:30.175Z"
   },
   {
     "eventId": 1,
@@ -8666,7 +8666,7 @@
         "points": 29,
         "pointsAgainst": null,
         "markers": [
-          "loss"
+          "win"
         ],
         "matchups": [
           {
@@ -9247,7 +9247,7 @@
       }
     ],
     "playerCount": 39,
-    "fetchedAt": "2026-11-30T17:50:36.209Z"
+    "fetchedAt": "2026-12-02T00:48:02.850Z"
   },
   {
     "eventId": 1,
@@ -11215,7 +11215,7 @@
       }
     ],
     "playerCount": 40,
-    "fetchedAt": "2026-11-30T17:50:08.574Z"
+    "fetchedAt": "2026-12-02T00:47:35.380Z"
   },
   {
     "eventId": 1,
@@ -12508,7 +12508,7 @@
         "points": 31,
         "pointsAgainst": null,
         "markers": [
-          "win"
+          "loss"
         ],
         "matchups": [
           {
@@ -13304,7 +13304,7 @@
       }
     ],
     "playerCount": 44,
-    "fetchedAt": "2026-11-30T17:49:40.404Z"
+    "fetchedAt": "2026-12-02T00:47:07.215Z"
   },
   {
     "eventId": 1,
@@ -15301,7 +15301,7 @@
       }
     ],
     "playerCount": 45,
-    "fetchedAt": "2026-11-30T17:49:12.768Z"
+    "fetchedAt": "2026-12-02T00:46:37.089Z"
   },
   {
     "eventId": 1,
@@ -15993,7 +15993,7 @@
       }
     ],
     "playerCount": 42,
-    "fetchedAt": "2026-11-30T17:48:40.313Z"
+    "fetchedAt": "2026-12-02T00:46:05.959Z"
   },
   {
     "eventId": 1,
@@ -17797,7 +17797,7 @@
         "points": 40,
         "pointsAgainst": null,
         "markers": [
-          "loss"
+          "win"
         ],
         "matchups": [
           {
@@ -18268,7 +18268,7 @@
       }
     ],
     "playerCount": 42,
-    "fetchedAt": "2026-11-30T17:48:12.955Z"
+    "fetchedAt": "2026-12-02T00:45:36.438Z"
   },
   {
     "eventId": 1,
@@ -20834,7 +20834,7 @@
       }
     ],
     "playerCount": 45,
-    "fetchedAt": "2026-11-30T17:47:43.327Z"
+    "fetchedAt": "2026-12-02T00:45:06.947Z"
   },
   {
     "eventId": 1,
@@ -20847,7 +20847,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-11-30T17:47:13.479Z"
+    "fetchedAt": "2026-12-02T00:44:34.288Z"
   },
   {
     "eventId": 1,
@@ -21238,7 +21238,7 @@
         "points": 41,
         "pointsAgainst": null,
         "markers": [
-          "win"
+          "loss"
         ],
         "matchups": [
           {
@@ -22520,7 +22520,7 @@
         "points": 40,
         "pointsAgainst": null,
         "markers": [
-          "loss"
+          "win"
         ],
         "matchups": [
           {
@@ -23511,7 +23511,7 @@
       }
     ],
     "playerCount": 50,
-    "fetchedAt": "2026-11-30T17:47:12.948Z"
+    "fetchedAt": "2026-12-02T00:44:33.689Z"
   },
   {
     "eventId": 1,
@@ -25664,7 +25664,7 @@
       }
     ],
     "playerCount": 47,
-    "fetchedAt": "2026-11-30T17:46:38.459Z"
+    "fetchedAt": "2026-12-02T00:43:58.455Z"
   },
   {
     "eventId": 1,
@@ -25924,7 +25924,7 @@
         "points": 34,
         "pointsAgainst": null,
         "markers": [
-          "win"
+          "loss"
         ],
         "matchups": [
           {
@@ -28015,7 +28015,7 @@
       }
     ],
     "playerCount": 46,
-    "fetchedAt": "2026-11-30T17:46:07.494Z"
+    "fetchedAt": "2026-12-02T00:43:26.350Z"
   },
   {
     "eventId": 1,
@@ -28442,9 +28442,9 @@
         ]
       },
       {
-        "name": "Tim Acreman",
-        "playerId": 8,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/8/event/1/round/32",
+        "name": "Adam Biswell",
+        "playerId": 25,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/25/event/1/round/32",
         "position": 9,
         "groupName": "Group 1",
         "groupNumber": 1,
@@ -28458,9 +28458,9 @@
         "matchups": []
       },
       {
-        "name": "Adam Biswell",
-        "playerId": 25,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/25/event/1/round/32",
+        "name": "Tim Acreman",
+        "playerId": 8,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/8/event/1/round/32",
         "position": 9,
         "groupName": "Group 1",
         "groupNumber": 1,
@@ -28713,33 +28713,6 @@
         ]
       },
       {
-        "name": "Oscar Williamson",
-        "playerId": 42,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/42/event/1/round/32",
-        "position": 6,
-        "groupName": "Group 2",
-        "groupNumber": 2,
-        "withdrawn": false,
-        "played": 1,
-        "wins": 0,
-        "losses": 1,
-        "points": 7,
-        "pointsAgainst": null,
-        "markers": [
-          "loss"
-        ],
-        "matchups": [
-          {
-            "opponentId": 38,
-            "opponentName": "Sophie Boobbyer",
-            "outcome": "loss",
-            "pointsFor": 7,
-            "pointsAgainst": 8,
-            "scoreText": "7-8"
-          }
-        ]
-      },
-      {
         "name": "Adam Farrer",
         "playerId": 110,
         "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/110/event/1/round/32",
@@ -28767,9 +28740,36 @@
         ]
       },
       {
-        "name": "Dominic Moret",
-        "playerId": 9,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/9/event/1/round/32",
+        "name": "Oscar Williamson",
+        "playerId": 42,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/42/event/1/round/32",
+        "position": 6,
+        "groupName": "Group 2",
+        "groupNumber": 2,
+        "withdrawn": false,
+        "played": 1,
+        "wins": 0,
+        "losses": 1,
+        "points": 7,
+        "pointsAgainst": null,
+        "markers": [
+          "loss"
+        ],
+        "matchups": [
+          {
+            "opponentId": 38,
+            "opponentName": "Sophie Boobbyer",
+            "outcome": "loss",
+            "pointsFor": 7,
+            "pointsAgainst": 8,
+            "scoreText": "7-8"
+          }
+        ]
+      },
+      {
+        "name": "Nicole Borzatti",
+        "playerId": 13,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/13/event/1/round/32",
         "position": 8,
         "groupName": "Group 2",
         "groupNumber": 2,
@@ -28783,9 +28783,9 @@
         "matchups": []
       },
       {
-        "name": "Nicole Borzatti",
-        "playerId": 13,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/13/event/1/round/32",
+        "name": "Dominic Moret",
+        "playerId": 9,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/9/event/1/round/32",
         "position": 8,
         "groupName": "Group 2",
         "groupNumber": 2,
@@ -28901,49 +28901,6 @@
         ]
       },
       {
-        "name": "Daniel Baulch",
-        "playerId": 142,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/142/event/1/round/32",
-        "position": 3,
-        "groupName": "Group 3",
-        "groupNumber": 3,
-        "withdrawn": false,
-        "played": 3,
-        "wins": 2,
-        "losses": 1,
-        "points": 23,
-        "pointsAgainst": null,
-        "markers": [
-          "win"
-        ],
-        "matchups": [
-          {
-            "opponentId": 20,
-            "opponentName": "Alasdair McCall",
-            "outcome": "win",
-            "pointsFor": 8,
-            "pointsAgainst": 7,
-            "scoreText": "8-7"
-          },
-          {
-            "opponentId": 72,
-            "opponentName": "Anthony Boobbyer",
-            "outcome": "win",
-            "pointsFor": 10,
-            "pointsAgainst": 5,
-            "scoreText": "10-5"
-          },
-          {
-            "opponentId": 10,
-            "opponentName": "Nicholas Suggit",
-            "outcome": "loss",
-            "pointsFor": 5,
-            "pointsAgainst": 10,
-            "scoreText": "5-10"
-          }
-        ]
-      },
-      {
         "name": "Richard Beales",
         "playerId": 3,
         "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/3/event/1/round/32",
@@ -28983,6 +28940,49 @@
             "pointsFor": 8,
             "pointsAgainst": 7,
             "scoreText": "8-7"
+          }
+        ]
+      },
+      {
+        "name": "Daniel Baulch",
+        "playerId": 142,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/142/event/1/round/32",
+        "position": 3,
+        "groupName": "Group 3",
+        "groupNumber": 3,
+        "withdrawn": false,
+        "played": 3,
+        "wins": 2,
+        "losses": 1,
+        "points": 23,
+        "pointsAgainst": null,
+        "markers": [
+          "win"
+        ],
+        "matchups": [
+          {
+            "opponentId": 20,
+            "opponentName": "Alasdair McCall",
+            "outcome": "win",
+            "pointsFor": 8,
+            "pointsAgainst": 7,
+            "scoreText": "8-7"
+          },
+          {
+            "opponentId": 72,
+            "opponentName": "Anthony Boobbyer",
+            "outcome": "win",
+            "pointsFor": 10,
+            "pointsAgainst": 5,
+            "scoreText": "10-5"
+          },
+          {
+            "opponentId": 10,
+            "opponentName": "Nicholas Suggit",
+            "outcome": "loss",
+            "pointsFor": 5,
+            "pointsAgainst": 10,
+            "scoreText": "5-10"
           }
         ]
       },
@@ -29038,25 +29038,9 @@
         ]
       },
       {
-        "name": "Leon Ooi",
-        "playerId": 63,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/63/event/1/round/32",
-        "position": 6,
-        "groupName": "Group 3",
-        "groupNumber": 3,
-        "withdrawn": false,
-        "played": 0,
-        "wins": 0,
-        "losses": 0,
-        "points": 0,
-        "pointsAgainst": null,
-        "markers": [],
-        "matchups": []
-      },
-      {
-        "name": "OMAR IBRAHIM",
-        "playerId": 36,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/36/event/1/round/32",
+        "name": "Dmitry Skorokhod",
+        "playerId": 102,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/102/event/1/round/32",
         "position": 6,
         "groupName": "Group 3",
         "groupNumber": 3,
@@ -29086,9 +29070,25 @@
         "matchups": []
       },
       {
-        "name": "Dmitry Skorokhod",
-        "playerId": 102,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/102/event/1/round/32",
+        "name": "OMAR IBRAHIM",
+        "playerId": 36,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/36/event/1/round/32",
+        "position": 6,
+        "groupName": "Group 3",
+        "groupNumber": 3,
+        "withdrawn": false,
+        "played": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0,
+        "pointsAgainst": null,
+        "markers": [],
+        "matchups": []
+      },
+      {
+        "name": "Leon Ooi",
+        "playerId": 63,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/63/event/1/round/32",
         "position": 6,
         "groupName": "Group 3",
         "groupNumber": 3,
@@ -29653,57 +29653,9 @@
         ]
       },
       {
-        "name": "Bharat Sreenivas Venkatesh",
-        "playerId": 26,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/26/event/1/round/32",
-        "position": 6,
-        "groupName": "Group 5",
-        "groupNumber": 5,
-        "withdrawn": true,
-        "played": 0,
-        "wins": 0,
-        "losses": 0,
-        "points": 0,
-        "pointsAgainst": null,
-        "markers": [],
-        "matchups": []
-      },
-      {
-        "name": "Parsa Baharlou",
-        "playerId": 157,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/157/event/1/round/32",
-        "position": 6,
-        "groupName": "Group 5",
-        "groupNumber": 5,
-        "withdrawn": true,
-        "played": 0,
-        "wins": 0,
-        "losses": 0,
-        "points": 0,
-        "pointsAgainst": null,
-        "markers": [],
-        "matchups": []
-      },
-      {
-        "name": "Celeste Narywonczyk",
-        "playerId": 71,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/71/event/1/round/32",
-        "position": 6,
-        "groupName": "Group 5",
-        "groupNumber": 5,
-        "withdrawn": false,
-        "played": 0,
-        "wins": 0,
-        "losses": 0,
-        "points": 0,
-        "pointsAgainst": null,
-        "markers": [],
-        "matchups": []
-      },
-      {
-        "name": "David Bales",
-        "playerId": 16,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/16/event/1/round/32",
+        "name": "peter orourke",
+        "playerId": 135,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/135/event/1/round/32",
         "position": 6,
         "groupName": "Group 5",
         "groupNumber": 5,
@@ -29733,9 +29685,9 @@
         "matchups": []
       },
       {
-        "name": "peter orourke",
-        "playerId": 135,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/135/event/1/round/32",
+        "name": "David Bales",
+        "playerId": 16,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/16/event/1/round/32",
         "position": 6,
         "groupName": "Group 5",
         "groupNumber": 5,
@@ -29747,10 +29699,58 @@
         "pointsAgainst": null,
         "markers": [],
         "matchups": []
+      },
+      {
+        "name": "Celeste Narywonczyk",
+        "playerId": 71,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/71/event/1/round/32",
+        "position": 6,
+        "groupName": "Group 5",
+        "groupNumber": 5,
+        "withdrawn": false,
+        "played": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0,
+        "pointsAgainst": null,
+        "markers": [],
+        "matchups": []
+      },
+      {
+        "name": "Parsa Baharlou",
+        "playerId": 157,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/157/event/1/round/32",
+        "position": 6,
+        "groupName": "Group 5",
+        "groupNumber": 5,
+        "withdrawn": true,
+        "played": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0,
+        "pointsAgainst": null,
+        "markers": [],
+        "matchups": []
+      },
+      {
+        "name": "Bharat Sreenivas Venkatesh",
+        "playerId": 26,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/26/event/1/round/32",
+        "position": 6,
+        "groupName": "Group 5",
+        "groupNumber": 5,
+        "withdrawn": true,
+        "played": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": 0,
+        "pointsAgainst": null,
+        "markers": [],
+        "matchups": []
       }
     ],
     "playerCount": 48,
-    "fetchedAt": "2026-11-30T17:45:36.701Z"
+    "fetchedAt": "2026-12-02T00:42:54.369Z"
   },
   {
     "eventId": 4,
@@ -30619,7 +30619,7 @@
       }
     ],
     "playerCount": 20,
-    "fetchedAt": "2026-11-30T17:54:46.201Z"
+    "fetchedAt": "2026-12-02T00:52:21.441Z"
   },
   {
     "eventId": 4,
@@ -30957,7 +30957,7 @@
       }
     ],
     "playerCount": 20,
-    "fetchedAt": "2026-11-30T17:54:31.657Z"
+    "fetchedAt": "2026-12-02T00:52:07.033Z"
   },
   {
     "eventId": 4,
@@ -31917,7 +31917,7 @@
       }
     ],
     "playerCount": 21,
-    "fetchedAt": "2026-11-30T17:54:18.420Z"
+    "fetchedAt": "2026-12-02T00:51:53.372Z"
   },
   {
     "eventId": 4,
@@ -31930,7 +31930,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-11-30T17:54:02.762Z"
+    "fetchedAt": "2026-12-02T00:51:39.130Z"
   },
   {
     "eventId": 4,
@@ -32825,7 +32825,7 @@
       }
     ],
     "playerCount": 19,
-    "fetchedAt": "2026-11-30T17:54:02.171Z"
+    "fetchedAt": "2026-12-02T00:51:38.546Z"
   },
   {
     "eventId": 4,
@@ -32838,7 +32838,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-11-30T17:53:50.030Z"
+    "fetchedAt": "2026-12-02T00:51:23.691Z"
   },
   {
     "eventId": 4,
@@ -32851,7 +32851,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-11-30T17:53:49.505Z"
+    "fetchedAt": "2026-12-02T00:51:23.110Z"
   },
   {
     "eventId": 4,
@@ -33793,7 +33793,7 @@
       }
     ],
     "playerCount": 17,
-    "fetchedAt": "2026-11-30T17:53:48.979Z"
+    "fetchedAt": "2026-12-02T00:51:22.527Z"
   },
   {
     "eventId": 4,
@@ -34612,7 +34612,7 @@
       }
     ],
     "playerCount": 15,
-    "fetchedAt": "2026-11-30T17:53:35.585Z"
+    "fetchedAt": "2026-12-02T00:51:10.793Z"
   },
   {
     "eventId": 4,
@@ -35383,7 +35383,7 @@
       }
     ],
     "playerCount": 15,
-    "fetchedAt": "2026-11-30T17:53:25.748Z"
+    "fetchedAt": "2026-12-02T00:50:58.552Z"
   },
   {
     "eventId": 4,
@@ -35862,6 +35862,6 @@
       }
     ],
     "playerCount": 12,
-    "fetchedAt": "2026-11-30T17:53:14.155Z"
+    "fetchedAt": "2026-12-02T00:50:48.001Z"
   }
 ]
