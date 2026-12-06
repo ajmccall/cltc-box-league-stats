@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T15:05:03.228Z",
+  "generatedAt": "2026-12-06T15:02:25.852Z",
   "includedRoundCount": 22,
   "excludedRoundCount": 7,
   "excludedRounds": [
@@ -4528,8 +4528,8 @@
       "name": "Arshad Munir",
       "totalRounds": 10,
       "totalWins": 15,
-      "totalLosses": 29,
-      "winRate": 0.341,
+      "totalLosses": 30,
+      "winRate": 0.333,
       "promotions": 3,
       "relegations": 2,
       "stayed": 4,
@@ -4572,8 +4572,8 @@
           "pointsAgainst": 36
         }
       ],
-      "tennisPointsFor": 266,
-      "tennisPointsAgainst": 394,
+      "tennisPointsFor": 271,
+      "tennisPointsAgainst": 404,
       "timeline": [
         {
           "eventId": 1,
@@ -5124,10 +5124,18 @@
           "withdrawn": false,
           "position": 5,
           "wins": 2,
-          "losses": 2,
-          "leaguePoints": 25,
+          "losses": 3,
+          "leaguePoints": 30,
           "leaguePointsAgainst": null,
           "matchups": [
+            {
+              "opponentId": 41,
+              "opponentName": "Matthew Takeuchi",
+              "outcome": "loss",
+              "pointsFor": 5,
+              "pointsAgainst": 10,
+              "scoreText": "5-10"
+            },
             {
               "opponentId": 28,
               "opponentName": "Warren Williamson",
@@ -11830,7 +11838,7 @@
           "groupNumber": 4,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 6,
+          "position": 7,
           "wins": 1,
           "losses": 3,
           "leaguePoints": 23,
@@ -14438,7 +14446,7 @@
           "groupNumber": 4,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 2,
+          "position": 4,
           "wins": 2,
           "losses": 3,
           "leaguePoints": 32,
@@ -15710,8 +15718,8 @@
       "name": "Gianluca Iorizzo",
       "totalRounds": 15,
       "totalWins": 26,
-      "totalLosses": 47,
-      "winRate": 0.356,
+      "totalLosses": 48,
+      "winRate": 0.351,
       "promotions": 1,
       "relegations": 1,
       "stayed": 12,
@@ -15738,11 +15746,11 @@
         {
           "opponentId": 43,
           "opponentName": "Mark Smith",
-          "played": 6,
+          "played": 7,
           "wins": 2,
-          "losses": 4,
-          "pointsFor": 41,
-          "pointsAgainst": 49
+          "losses": 5,
+          "pointsFor": 46,
+          "pointsAgainst": 59
         },
         {
           "opponentId": 8,
@@ -15754,8 +15762,8 @@
           "pointsAgainst": 50
         }
       ],
-      "tennisPointsFor": 514,
-      "tennisPointsAgainst": 617,
+      "tennisPointsFor": 519,
+      "tennisPointsAgainst": 627,
       "timeline": [
         {
           "eventId": 1,
@@ -16663,12 +16671,20 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 4,
+          "position": 3,
           "wins": 3,
-          "losses": 1,
-          "leaguePoints": 33,
+          "losses": 2,
+          "leaguePoints": 38,
           "leaguePointsAgainst": null,
           "matchups": [
+            {
+              "opponentId": 43,
+              "opponentName": "Mark Smith",
+              "outcome": "loss",
+              "pointsFor": 5,
+              "pointsAgainst": 10,
+              "scoreText": "5-10"
+            },
             {
               "opponentId": 17,
               "opponentName": "Harry Ikin",
@@ -24018,9 +24034,9 @@
       "playerId": 43,
       "name": "Mark Smith",
       "totalRounds": 12,
-      "totalWins": 37,
+      "totalWins": 38,
       "totalLosses": 13,
-      "winRate": 0.74,
+      "winRate": 0.745,
       "promotions": 1,
       "relegations": 1,
       "stayed": 9,
@@ -24038,11 +24054,11 @@
         {
           "opponentId": 2,
           "opponentName": "Gianluca Iorizzo",
-          "played": 6,
-          "wins": 4,
+          "played": 7,
+          "wins": 5,
           "losses": 2,
-          "pointsFor": 49,
-          "pointsAgainst": 41
+          "pointsFor": 59,
+          "pointsAgainst": 46
         },
         {
           "opponentId": 17,
@@ -24063,8 +24079,8 @@
           "pointsAgainst": 36
         }
       ],
-      "tennisPointsFor": 457,
-      "tennisPointsAgainst": 293,
+      "tennisPointsFor": 467,
+      "tennisPointsAgainst": 298,
       "timeline": [
         {
           "eventId": 1,
@@ -24726,11 +24742,19 @@
           "groupSize": 10,
           "withdrawn": false,
           "position": 8,
-          "wins": 2,
+          "wins": 3,
           "losses": 0,
-          "leaguePoints": 16,
+          "leaguePoints": 26,
           "leaguePointsAgainst": null,
           "matchups": [
+            {
+              "opponentId": 2,
+              "opponentName": "Gianluca Iorizzo",
+              "outcome": "win",
+              "pointsFor": 10,
+              "pointsAgainst": 5,
+              "scoreText": "10-5"
+            },
             {
               "opponentId": 22,
               "opponentName": "Matthew Burt",
@@ -26169,9 +26193,9 @@
       "playerId": 41,
       "name": "Matthew Takeuchi",
       "totalRounds": 11,
-      "totalWins": 18,
+      "totalWins": 20,
       "totalLosses": 12,
-      "winRate": 0.6,
+      "winRate": 0.625,
       "promotions": 2,
       "relegations": 1,
       "stayed": 7,
@@ -26214,8 +26238,8 @@
           "pointsAgainst": 20
         }
       ],
-      "tennisPointsFor": 254,
-      "tennisPointsAgainst": 196,
+      "tennisPointsFor": 275,
+      "tennisPointsAgainst": 205,
       "timeline": [
         {
           "eventId": 1,
@@ -26697,12 +26721,28 @@
           "groupNumber": 4,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 8,
-          "wins": 1,
+          "position": 3,
+          "wins": 3,
           "losses": 0,
-          "leaguePoints": 13,
+          "leaguePoints": 34,
           "leaguePointsAgainst": null,
           "matchups": [
+            {
+              "opponentId": 28,
+              "opponentName": "Warren Williamson",
+              "outcome": "win",
+              "pointsFor": 11,
+              "pointsAgainst": 4,
+              "scoreText": "11-4"
+            },
+            {
+              "opponentId": 66,
+              "opponentName": "Arshad Munir",
+              "outcome": "win",
+              "pointsFor": 10,
+              "pointsAgainst": 5,
+              "scoreText": "10-5"
+            },
             {
               "opponentId": 75,
               "opponentName": "Doreen Lam",
@@ -30390,7 +30430,7 @@
       "stayed": 0,
       "bestPosition": {
         "groupNumber": 1,
-        "position": 3,
+        "position": 4,
         "roundId": 32,
         "roundLabel": "Autumn 2026 - All The Leaves Are Brown | CLTC - Box Leagues",
         "roundStart": "8 Sep",
@@ -30529,7 +30569,7 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 3,
+          "position": 4,
           "wins": 1,
           "losses": 4,
           "leaguePoints": 34,
@@ -34810,7 +34850,7 @@
           "groupNumber": 4,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 4,
+          "position": 6,
           "wins": 2,
           "losses": 2,
           "leaguePoints": 28,
@@ -38953,7 +38993,7 @@
           "groupNumber": 4,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 7,
+          "position": 8,
           "wins": 0,
           "losses": 6,
           "leaguePoints": 20,
@@ -40923,8 +40963,8 @@
       "name": "Warren Williamson",
       "totalRounds": 12,
       "totalWins": 30,
-      "totalLosses": 28,
-      "winRate": 0.517,
+      "totalLosses": 29,
+      "winRate": 0.508,
       "promotions": 1,
       "relegations": 2,
       "stayed": 8,
@@ -40967,8 +41007,8 @@
           "pointsAgainst": 28
         }
       ],
-      "tennisPointsFor": 418,
-      "tennisPointsAgainst": 469,
+      "tennisPointsFor": 422,
+      "tennisPointsAgainst": 480,
       "timeline": [
         {
           "eventId": 1,
@@ -41685,12 +41725,20 @@
           "groupNumber": 4,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 3,
+          "position": 2,
           "wins": 3,
-          "losses": 0,
-          "leaguePoints": 31,
+          "losses": 1,
+          "leaguePoints": 35,
           "leaguePointsAgainst": null,
           "matchups": [
+            {
+              "opponentId": 41,
+              "opponentName": "Matthew Takeuchi",
+              "outcome": "loss",
+              "pointsFor": 4,
+              "pointsAgainst": 11,
+              "scoreText": "4-11"
+            },
             {
               "opponentId": 108,
               "opponentName": "Stephen Power",
