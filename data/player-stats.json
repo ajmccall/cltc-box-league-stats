@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:02:25.852Z",
+  "generatedAt": "2026-12-07T18:03:30.616Z",
   "includedRoundCount": 22,
   "excludedRoundCount": 7,
   "excludedRounds": [
@@ -16671,7 +16671,7 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 3,
+          "position": 4,
           "wins": 3,
           "losses": 2,
           "leaguePoints": 38,
@@ -17141,8 +17141,8 @@
       "name": "Harry Ikin",
       "totalRounds": 15,
       "totalWins": 29,
-      "totalLosses": 39,
-      "winRate": 0.426,
+      "totalLosses": 40,
+      "winRate": 0.42,
       "promotions": 5,
       "relegations": 3,
       "stayed": 6,
@@ -17185,8 +17185,8 @@
           "pointsAgainst": 51
         }
       ],
-      "tennisPointsFor": 454,
-      "tennisPointsAgainst": 491,
+      "tennisPointsFor": 456,
+      "tennisPointsAgainst": 504,
       "timeline": [
         {
           "eventId": 1,
@@ -17991,10 +17991,18 @@
           "withdrawn": false,
           "position": 1,
           "wins": 3,
-          "losses": 3,
-          "leaguePoints": 49,
+          "losses": 4,
+          "leaguePoints": 51,
           "leaguePointsAgainst": null,
           "matchups": [
+            {
+              "opponentId": 22,
+              "opponentName": "Matthew Burt",
+              "outcome": "loss",
+              "pointsFor": 2,
+              "pointsAgainst": 13,
+              "scoreText": "2-13"
+            },
             {
               "opponentId": 2,
               "opponentName": "Gianluca Iorizzo",
@@ -19217,7 +19225,7 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 2,
+          "position": 3,
           "wins": 4,
           "losses": 0,
           "leaguePoints": 38,
@@ -25778,9 +25786,9 @@
       "playerId": 22,
       "name": "Matthew Burt",
       "totalRounds": 8,
-      "totalWins": 20,
+      "totalWins": 21,
       "totalLosses": 1,
-      "winRate": 0.952,
+      "winRate": 0.955,
       "promotions": 0,
       "relegations": 0,
       "stayed": 7,
@@ -25795,6 +25803,15 @@
         "eventName": "CLTC Open Box League"
       },
       "topOpponents": [
+        {
+          "opponentId": 17,
+          "opponentName": "Harry Ikin",
+          "played": 4,
+          "wins": 4,
+          "losses": 0,
+          "pointsFor": 46,
+          "pointsAgainst": 14
+        },
         {
           "opponentId": 43,
           "opponentName": "Mark Smith",
@@ -25812,19 +25829,10 @@
           "losses": 0,
           "pointsFor": 33,
           "pointsAgainst": 12
-        },
-        {
-          "opponentId": 17,
-          "opponentName": "Harry Ikin",
-          "played": 3,
-          "wins": 3,
-          "losses": 0,
-          "pointsFor": 33,
-          "pointsAgainst": 12
         }
       ],
-      "tennisPointsFor": 220,
-      "tennisPointsAgainst": 95,
+      "tennisPointsFor": 233,
+      "tennisPointsAgainst": 97,
       "timeline": [
         {
           "eventId": 1,
@@ -26149,12 +26157,20 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 6,
-          "wins": 2,
+          "position": 2,
+          "wins": 3,
           "losses": 1,
-          "leaguePoints": 27,
+          "leaguePoints": 40,
           "leaguePointsAgainst": null,
           "matchups": [
+            {
+              "opponentId": 17,
+              "opponentName": "Harry Ikin",
+              "outcome": "win",
+              "pointsFor": 13,
+              "pointsAgainst": 2,
+              "scoreText": "13-2"
+            },
             {
               "opponentId": 43,
               "opponentName": "Mark Smith",
@@ -29053,7 +29069,7 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 5,
+          "position": 6,
           "wins": 1,
           "losses": 4,
           "leaguePoints": 31,
@@ -30430,7 +30446,7 @@
       "stayed": 0,
       "bestPosition": {
         "groupNumber": 1,
-        "position": 4,
+        "position": 5,
         "roundId": 32,
         "roundLabel": "Autumn 2026 - All The Leaves Are Brown | CLTC - Box Leagues",
         "roundStart": "8 Sep",
@@ -30569,7 +30585,7 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 4,
+          "position": 5,
           "wins": 1,
           "losses": 4,
           "leaguePoints": 34,
