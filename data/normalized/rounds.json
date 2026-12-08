@@ -1325,7 +1325,7 @@
       }
     ],
     "playerCount": 27,
-    "fetchedAt": "2026-12-07T18:01:26.270Z"
+    "fetchedAt": "2026-12-08T17:34:27.603Z"
   },
   {
     "eventId": 1,
@@ -3072,7 +3072,7 @@
       }
     ],
     "playerCount": 34,
-    "fetchedAt": "2026-12-07T18:01:01.178Z"
+    "fetchedAt": "2026-12-08T17:34:08.511Z"
   },
   {
     "eventId": 1,
@@ -4188,7 +4188,7 @@
       }
     ],
     "playerCount": 35,
-    "fetchedAt": "2026-12-07T18:00:31.915Z"
+    "fetchedAt": "2026-12-08T17:33:43.529Z"
   },
   {
     "eventId": 1,
@@ -5394,7 +5394,7 @@
       }
     ],
     "playerCount": 37,
-    "fetchedAt": "2026-12-07T18:00:00.143Z"
+    "fetchedAt": "2026-12-08T17:33:18.998Z"
   },
   {
     "eventId": 1,
@@ -6855,7 +6855,7 @@
       }
     ],
     "playerCount": 39,
-    "fetchedAt": "2026-12-07T17:59:29.280Z"
+    "fetchedAt": "2026-12-08T17:32:52.605Z"
   },
   {
     "eventId": 1,
@@ -7515,7 +7515,7 @@
       }
     ],
     "playerCount": 40,
-    "fetchedAt": "2026-12-07T17:58:59.805Z"
+    "fetchedAt": "2026-12-08T17:32:24.668Z"
   },
   {
     "eventId": 1,
@@ -9247,7 +9247,7 @@
       }
     ],
     "playerCount": 39,
-    "fetchedAt": "2026-12-07T17:58:27.389Z"
+    "fetchedAt": "2026-12-08T17:31:56.610Z"
   },
   {
     "eventId": 1,
@@ -11215,7 +11215,7 @@
       }
     ],
     "playerCount": 40,
-    "fetchedAt": "2026-12-07T17:57:55.413Z"
+    "fetchedAt": "2026-12-08T17:31:29.041Z"
   },
   {
     "eventId": 1,
@@ -13304,7 +13304,7 @@
       }
     ],
     "playerCount": 44,
-    "fetchedAt": "2026-12-07T17:57:22.762Z"
+    "fetchedAt": "2026-12-08T17:31:00.848Z"
   },
   {
     "eventId": 1,
@@ -15301,7 +15301,7 @@
       }
     ],
     "playerCount": 45,
-    "fetchedAt": "2026-12-07T17:56:46.903Z"
+    "fetchedAt": "2026-12-08T17:30:28.805Z"
   },
   {
     "eventId": 1,
@@ -15993,7 +15993,7 @@
       }
     ],
     "playerCount": 42,
-    "fetchedAt": "2026-12-07T17:56:11.361Z"
+    "fetchedAt": "2026-12-08T17:29:56.513Z"
   },
   {
     "eventId": 1,
@@ -18268,7 +18268,7 @@
       }
     ],
     "playerCount": 42,
-    "fetchedAt": "2026-12-07T17:55:39.787Z"
+    "fetchedAt": "2026-12-08T17:29:28.203Z"
   },
   {
     "eventId": 1,
@@ -20834,7 +20834,7 @@
       }
     ],
     "playerCount": 45,
-    "fetchedAt": "2026-12-07T17:55:04.010Z"
+    "fetchedAt": "2026-12-08T17:28:57.943Z"
   },
   {
     "eventId": 1,
@@ -20847,7 +20847,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-07T17:54:31.232Z"
+    "fetchedAt": "2026-12-08T17:28:24.971Z"
   },
   {
     "eventId": 1,
@@ -23511,7 +23511,7 @@
       }
     ],
     "playerCount": 50,
-    "fetchedAt": "2026-12-07T17:54:30.537Z"
+    "fetchedAt": "2026-12-08T17:28:24.396Z"
   },
   {
     "eventId": 1,
@@ -25664,7 +25664,7 @@
       }
     ],
     "playerCount": 47,
-    "fetchedAt": "2026-12-07T17:53:48.817Z"
+    "fetchedAt": "2026-12-08T17:27:48.518Z"
   },
   {
     "eventId": 1,
@@ -28015,7 +28015,7 @@
       }
     ],
     "playerCount": 46,
-    "fetchedAt": "2026-12-07T17:53:10.384Z"
+    "fetchedAt": "2026-12-08T17:27:15.546Z"
   },
   {
     "eventId": 1,
@@ -29862,7 +29862,20 @@
       }
     ],
     "playerCount": 48,
-    "fetchedAt": "2026-12-07T17:52:35.166Z"
+    "fetchedAt": "2026-12-08T17:26:43.403Z"
+  },
+  {
+    "eventId": 1,
+    "eventName": "CLTC Open Box League",
+    "roundId": 36,
+    "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues | LTA - Tennis for Britain",
+    "roundStart": "11 Dec",
+    "roundEnd": "7 Mar 2027",
+    "url": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
+    "groupContentUrls": [],
+    "players": [],
+    "playerCount": 0,
+    "fetchedAt": "2026-12-08T17:26:10.285Z"
   },
   {
     "eventId": 4,
@@ -30731,7 +30744,7 @@
       }
     ],
     "playerCount": 20,
-    "fetchedAt": "2026-12-07T18:03:30.345Z"
+    "fetchedAt": "2026-12-08T17:36:19.458Z"
   },
   {
     "eventId": 4,
@@ -31069,7 +31082,7 @@
       }
     ],
     "playerCount": 20,
-    "fetchedAt": "2026-12-07T18:03:14.936Z"
+    "fetchedAt": "2026-12-08T17:36:04.570Z"
   },
   {
     "eventId": 4,
@@ -32029,7 +32042,7 @@
       }
     ],
     "playerCount": 21,
-    "fetchedAt": "2026-12-07T18:02:58.921Z"
+    "fetchedAt": "2026-12-08T17:35:50.055Z"
   },
   {
     "eventId": 4,
@@ -32042,7 +32055,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-07T18:02:40.904Z"
+    "fetchedAt": "2026-12-08T17:35:33.810Z"
   },
   {
     "eventId": 4,
@@ -32937,7 +32950,7 @@
       }
     ],
     "playerCount": 19,
-    "fetchedAt": "2026-12-07T18:02:40.303Z"
+    "fetchedAt": "2026-12-08T17:35:33.233Z"
   },
   {
     "eventId": 4,
@@ -32950,7 +32963,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-07T18:02:22.495Z"
+    "fetchedAt": "2026-12-08T17:35:19.069Z"
   },
   {
     "eventId": 4,
@@ -32963,7 +32976,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-07T18:02:21.901Z"
+    "fetchedAt": "2026-12-08T17:35:18.487Z"
   },
   {
     "eventId": 4,
@@ -33905,7 +33918,7 @@
       }
     ],
     "playerCount": 17,
-    "fetchedAt": "2026-12-07T18:02:21.320Z"
+    "fetchedAt": "2026-12-08T17:35:17.907Z"
   },
   {
     "eventId": 4,
@@ -34724,7 +34737,7 @@
       }
     ],
     "playerCount": 15,
-    "fetchedAt": "2026-12-07T18:02:09.011Z"
+    "fetchedAt": "2026-12-08T17:35:05.312Z"
   },
   {
     "eventId": 4,
@@ -35495,7 +35508,7 @@
       }
     ],
     "playerCount": 15,
-    "fetchedAt": "2026-12-07T18:01:57.070Z"
+    "fetchedAt": "2026-12-08T17:34:53.020Z"
   },
   {
     "eventId": 4,
@@ -35982,6 +35995,19 @@
       }
     ],
     "playerCount": 12,
-    "fetchedAt": "2026-12-07T18:01:42.829Z"
+    "fetchedAt": "2026-12-08T17:34:41.960Z"
+  },
+  {
+    "eventId": 4,
+    "eventName": "CLTC Women's Box League",
+    "roundId": 35,
+    "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues | LTA - Tennis for Britain",
+    "roundStart": "11 Dec",
+    "roundEnd": "7 Mar 2027",
+    "url": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/4/round/35",
+    "groupContentUrls": [],
+    "players": [],
+    "playerCount": 0,
+    "fetchedAt": "2026-12-08T17:34:33.363Z"
   }
 ]
