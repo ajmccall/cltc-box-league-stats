@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-12-09T19:48:30.610Z",
+  "capturedAt": "2026-12-09T19:48:30.733Z",
+  "events": [
+    {
+      "eventId": 1,
+      "eventName": "CLTC Open Box League",
+      "roundId": 36,
+      "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues | LTA - Tennis for Britain",
+      "roundStart": "11 Dec",
+      "roundEnd": "7 Mar 2027",
+      "players": []
+    },
+    {
+      "eventId": 4,
+      "eventName": "CLTC Women's Box League",
+      "roundId": 35,
+      "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues | LTA - Tennis for Britain",
+      "roundStart": "11 Dec",
+      "roundEnd": "7 Mar 2027",
+      "players": []
+    }
+  ]
+}
