@@ -1325,7 +1325,7 @@
       }
     ],
     "playerCount": 27,
-    "fetchedAt": "2026-12-16T01:52:42.800Z"
+    "fetchedAt": "2026-12-16T16:39:06.876Z"
   },
   {
     "eventId": 1,
@@ -3072,7 +3072,7 @@
       }
     ],
     "playerCount": 34,
-    "fetchedAt": "2026-12-16T01:52:22.580Z"
+    "fetchedAt": "2026-12-16T16:38:41.472Z"
   },
   {
     "eventId": 1,
@@ -4188,7 +4188,7 @@
       }
     ],
     "playerCount": 35,
-    "fetchedAt": "2026-12-16T01:51:58.707Z"
+    "fetchedAt": "2026-12-16T16:38:14.163Z"
   },
   {
     "eventId": 1,
@@ -5394,7 +5394,7 @@
       }
     ],
     "playerCount": 37,
-    "fetchedAt": "2026-12-16T01:51:33.779Z"
+    "fetchedAt": "2026-12-16T16:37:45.785Z"
   },
   {
     "eventId": 1,
@@ -6855,7 +6855,7 @@
       }
     ],
     "playerCount": 39,
-    "fetchedAt": "2026-12-16T01:51:07.936Z"
+    "fetchedAt": "2026-12-16T16:37:15.726Z"
   },
   {
     "eventId": 1,
@@ -7515,7 +7515,7 @@
       }
     ],
     "playerCount": 40,
-    "fetchedAt": "2026-12-16T01:50:40.023Z"
+    "fetchedAt": "2026-12-16T16:36:41.955Z"
   },
   {
     "eventId": 1,
@@ -9247,7 +9247,7 @@
       }
     ],
     "playerCount": 39,
-    "fetchedAt": "2026-12-16T01:50:11.515Z"
+    "fetchedAt": "2026-12-16T16:36:09.085Z"
   },
   {
     "eventId": 1,
@@ -10143,7 +10143,7 @@
         "points": 39,
         "pointsAgainst": null,
         "markers": [
-          "win"
+          "loss"
         ],
         "matchups": [
           {
@@ -11215,7 +11215,7 @@
       }
     ],
     "playerCount": 40,
-    "fetchedAt": "2026-12-16T01:49:43.685Z"
+    "fetchedAt": "2026-12-16T16:35:38.577Z"
   },
   {
     "eventId": 1,
@@ -11744,7 +11744,7 @@
         "points": 31,
         "pointsAgainst": null,
         "markers": [
-          "win"
+          "loss"
         ],
         "matchups": [
           {
@@ -12508,7 +12508,7 @@
         "points": 31,
         "pointsAgainst": null,
         "markers": [
-          "loss"
+          "win"
         ],
         "matchups": [
           {
@@ -13304,7 +13304,7 @@
       }
     ],
     "playerCount": 44,
-    "fetchedAt": "2026-12-16T01:49:14.514Z"
+    "fetchedAt": "2026-12-16T16:35:06.916Z"
   },
   {
     "eventId": 1,
@@ -15301,7 +15301,7 @@
       }
     ],
     "playerCount": 45,
-    "fetchedAt": "2026-12-16T01:48:43.333Z"
+    "fetchedAt": "2026-12-16T16:34:29.065Z"
   },
   {
     "eventId": 1,
@@ -15993,7 +15993,7 @@
       }
     ],
     "playerCount": 42,
-    "fetchedAt": "2026-12-16T01:48:12.836Z"
+    "fetchedAt": "2026-12-16T16:33:52.503Z"
   },
   {
     "eventId": 1,
@@ -18268,7 +18268,7 @@
       }
     ],
     "playerCount": 42,
-    "fetchedAt": "2026-12-16T01:47:41.885Z"
+    "fetchedAt": "2026-12-16T16:33:21.001Z"
   },
   {
     "eventId": 1,
@@ -20834,7 +20834,7 @@
       }
     ],
     "playerCount": 45,
-    "fetchedAt": "2026-12-16T01:47:12.158Z"
+    "fetchedAt": "2026-12-16T16:32:47.002Z"
   },
   {
     "eventId": 1,
@@ -20847,7 +20847,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-16T01:46:39.915Z"
+    "fetchedAt": "2026-12-16T16:32:08.548Z"
   },
   {
     "eventId": 1,
@@ -22520,7 +22520,7 @@
         "points": 40,
         "pointsAgainst": null,
         "markers": [
-          "win"
+          "loss"
         ],
         "matchups": [
           {
@@ -23511,7 +23511,7 @@
       }
     ],
     "playerCount": 50,
-    "fetchedAt": "2026-12-16T01:46:39.336Z"
+    "fetchedAt": "2026-12-16T16:32:07.949Z"
   },
   {
     "eventId": 1,
@@ -25664,7 +25664,7 @@
       }
     ],
     "playerCount": 47,
-    "fetchedAt": "2026-12-16T01:46:04.540Z"
+    "fetchedAt": "2026-12-16T16:31:24.447Z"
   },
   {
     "eventId": 1,
@@ -28015,7 +28015,7 @@
       }
     ],
     "playerCount": 46,
-    "fetchedAt": "2026-12-16T01:45:30.407Z"
+    "fetchedAt": "2026-12-16T16:30:42.674Z"
   },
   {
     "eventId": 1,
@@ -29862,7 +29862,7 @@
       }
     ],
     "playerCount": 48,
-    "fetchedAt": "2026-12-16T01:44:58.046Z"
+    "fetchedAt": "2026-12-16T16:30:07.240Z"
   },
   {
     "eventId": 1,
@@ -30646,7 +30646,7 @@
       }
     ],
     "playerCount": 45,
-    "fetchedAt": "2026-12-16T01:44:24.218Z"
+    "fetchedAt": "2026-12-16T16:29:24.998Z"
   },
   {
     "eventId": 4,
@@ -31515,7 +31515,7 @@
       }
     ],
     "playerCount": 20,
-    "fetchedAt": "2026-12-16T01:54:38.043Z"
+    "fetchedAt": "2026-12-16T16:41:31.685Z"
   },
   {
     "eventId": 4,
@@ -31853,7 +31853,7 @@
       }
     ],
     "playerCount": 20,
-    "fetchedAt": "2026-12-16T01:54:22.832Z"
+    "fetchedAt": "2026-12-16T16:41:13.734Z"
   },
   {
     "eventId": 4,
@@ -32813,7 +32813,7 @@
       }
     ],
     "playerCount": 21,
-    "fetchedAt": "2026-12-16T01:54:09.250Z"
+    "fetchedAt": "2026-12-16T16:40:54.905Z"
   },
   {
     "eventId": 4,
@@ -32826,7 +32826,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-16T01:53:54.383Z"
+    "fetchedAt": "2026-12-16T16:40:38.155Z"
   },
   {
     "eventId": 4,
@@ -33721,7 +33721,7 @@
       }
     ],
     "playerCount": 19,
-    "fetchedAt": "2026-12-16T01:53:53.790Z"
+    "fetchedAt": "2026-12-16T16:40:37.560Z"
   },
   {
     "eventId": 4,
@@ -33734,7 +33734,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-16T01:53:40.742Z"
+    "fetchedAt": "2026-12-16T16:40:19.581Z"
   },
   {
     "eventId": 4,
@@ -33747,7 +33747,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-16T01:53:40.163Z"
+    "fetchedAt": "2026-12-16T16:40:18.992Z"
   },
   {
     "eventId": 4,
@@ -34689,7 +34689,7 @@
       }
     ],
     "playerCount": 17,
-    "fetchedAt": "2026-12-16T01:53:39.586Z"
+    "fetchedAt": "2026-12-16T16:40:18.401Z"
   },
   {
     "eventId": 4,
@@ -35508,7 +35508,7 @@
       }
     ],
     "playerCount": 15,
-    "fetchedAt": "2026-12-16T01:53:28.053Z"
+    "fetchedAt": "2026-12-16T16:40:01.081Z"
   },
   {
     "eventId": 4,
@@ -36279,7 +36279,7 @@
       }
     ],
     "playerCount": 15,
-    "fetchedAt": "2026-12-16T01:53:16.033Z"
+    "fetchedAt": "2026-12-16T16:39:50.390Z"
   },
   {
     "eventId": 4,
@@ -36766,7 +36766,7 @@
       }
     ],
     "playerCount": 12,
-    "fetchedAt": "2026-12-16T01:53:05.638Z"
+    "fetchedAt": "2026-12-16T16:39:35.370Z"
   },
   {
     "eventId": 4,
@@ -36959,6 +36959,6 @@
       }
     ],
     "playerCount": 11,
-    "fetchedAt": "2026-12-16T01:52:56.873Z"
+    "fetchedAt": "2026-12-16T16:39:25.760Z"
   }
 ]
