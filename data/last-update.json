@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T00:02:22.794Z",
+  "generatedAt": "2026-12-16T01:54:38.333Z",
   "rounds": 31,
-  "players": 106,
+  "players": 108,
   "events": [
     {
       "id": 1,
@@ -19,6 +19,6 @@
     "open seed 25: cookie wall encountered, submitting consent.",
     "Scraping event 4 (women)",
     "women seed 26: cookie wall encountered, submitting consent.",
-    "Excluded rounds from stats: 7 (zero-activity), 19 (zero-activity), 24 (zero-activity), 36 (zero-activity), 18 (zero-activity), 22 (zero-activity), 24 (zero-activity), 25 (zero-activity), 35 (zero-activity)"
+    "Excluded rounds from stats: 7 (zero-activity), 19 (zero-activity), 24 (zero-activity), 18 (zero-activity), 22 (zero-activity), 24 (zero-activity), 25 (zero-activity), 35 (zero-activity)"
   ]
 }
