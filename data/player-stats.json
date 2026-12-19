@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:56:19.795Z",
+  "generatedAt": "2026-12-19T11:25:18.171Z",
   "includedRoundCount": 23,
   "excludedRoundCount": 8,
   "excludedRounds": [
@@ -1108,7 +1108,7 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 3,
+          "position": 5,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -2709,7 +2709,7 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 3,
+          "position": 5,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -8653,7 +8653,7 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 3,
+          "position": 5,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -28088,11 +28088,11 @@
       "stayed": 8,
       "bestPosition": {
         "groupNumber": 2,
-        "position": 2,
-        "roundId": 36,
-        "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues",
-        "roundStart": "12 Dec",
-        "roundEnd": "7 Mar 2027",
+        "position": 4,
+        "roundId": 32,
+        "roundLabel": "Autumn 2026 - All The Leaves Are Brown | CLTC - Box Leagues",
+        "roundStart": "8 Sep",
+        "roundEnd": "6 Dec",
         "eventId": 1,
         "eventName": "CLTC Open Box League"
       },
@@ -28883,7 +28883,7 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 2,
+          "position": 4,
           "wins": 0,
           "losses": 1,
           "leaguePoints": 1,
@@ -30153,9 +30153,9 @@
       "playerId": 10,
       "name": "Nicholas Suggit",
       "totalRounds": 15,
-      "totalWins": 31,
+      "totalWins": 32,
       "totalLosses": 29,
-      "winRate": 0.517,
+      "winRate": 0.525,
       "promotions": 3,
       "relegations": 2,
       "stayed": 9,
@@ -30189,17 +30189,17 @@
           "pointsAgainst": 33
         },
         {
-          "opponentId": 4,
-          "opponentName": "Clive Coulson",
+          "opponentId": 77,
+          "opponentName": "Wendy Bignold",
           "played": 4,
-          "wins": 2,
-          "losses": 2,
-          "pointsFor": 28,
-          "pointsAgainst": 32
+          "wins": 4,
+          "losses": 0,
+          "pointsFor": 43,
+          "pointsAgainst": 17
         }
       ],
-      "tennisPointsFor": 458,
-      "tennisPointsAgainst": 430,
+      "tennisPointsFor": 470,
+      "tennisPointsAgainst": 433,
       "timeline": [
         {
           "eventId": 1,
@@ -31018,12 +31018,21 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 3,
-          "wins": 0,
+          "position": 2,
+          "wins": 1,
           "losses": 0,
-          "leaguePoints": 0,
+          "leaguePoints": 12,
           "leaguePointsAgainst": null,
-          "matchups": [],
+          "matchups": [
+            {
+              "opponentId": 77,
+              "opponentName": "Wendy Bignold",
+              "outcome": "win",
+              "pointsFor": 12,
+              "pointsAgainst": 3,
+              "scoreText": "12-3"
+            }
+          ],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
           "transition": null,
           "resultCode": "none",
@@ -34296,7 +34305,7 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 3,
+          "position": 5,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -41536,7 +41545,7 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 3,
+          "position": 5,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -42879,8 +42888,8 @@
       "name": "Wendy Bignold",
       "totalRounds": 15,
       "totalWins": 51,
-      "totalLosses": 34,
-      "winRate": 0.6,
+      "totalLosses": 35,
+      "winRate": 0.593,
       "promotions": 3,
       "relegations": 0,
       "stayed": 10,
@@ -42923,8 +42932,8 @@
           "pointsAgainst": 8
         }
       ],
-      "tennisPointsFor": 724,
-      "tennisPointsAgainst": 548,
+      "tennisPointsFor": 727,
+      "tennisPointsAgainst": 560,
       "timeline": [
         {
           "eventId": 1,
@@ -43555,10 +43564,19 @@
           "withdrawn": false,
           "position": 3,
           "wins": 0,
-          "losses": 0,
-          "leaguePoints": 0,
+          "losses": 1,
+          "leaguePoints": 3,
           "leaguePointsAgainst": null,
-          "matchups": [],
+          "matchups": [
+            {
+              "opponentId": 10,
+              "opponentName": "Nicholas Suggit",
+              "outcome": "loss",
+              "pointsFor": 3,
+              "pointsAgainst": 12,
+              "scoreText": "3-12"
+            }
+          ],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
           "transition": null,
           "resultCode": "none",
