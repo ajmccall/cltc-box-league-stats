@@ -1325,7 +1325,7 @@
       }
     ],
     "playerCount": 27,
-    "fetchedAt": "2026-12-20T11:32:27.744Z"
+    "fetchedAt": "2026-12-21T13:58:18.899Z"
   },
   {
     "eventId": 1,
@@ -3072,7 +3072,7 @@
       }
     ],
     "playerCount": 34,
-    "fetchedAt": "2026-12-20T11:32:04.599Z"
+    "fetchedAt": "2026-12-21T13:57:58.740Z"
   },
   {
     "eventId": 1,
@@ -4188,7 +4188,7 @@
       }
     ],
     "playerCount": 35,
-    "fetchedAt": "2026-12-20T11:31:39.962Z"
+    "fetchedAt": "2026-12-21T13:57:32.453Z"
   },
   {
     "eventId": 1,
@@ -5394,7 +5394,7 @@
       }
     ],
     "playerCount": 37,
-    "fetchedAt": "2026-12-20T11:31:13.286Z"
+    "fetchedAt": "2026-12-21T13:57:06.047Z"
   },
   {
     "eventId": 1,
@@ -6855,7 +6855,7 @@
       }
     ],
     "playerCount": 39,
-    "fetchedAt": "2026-12-20T11:30:44.788Z"
+    "fetchedAt": "2026-12-21T13:56:37.830Z"
   },
   {
     "eventId": 1,
@@ -7515,7 +7515,7 @@
       }
     ],
     "playerCount": 40,
-    "fetchedAt": "2026-12-20T11:30:12.209Z"
+    "fetchedAt": "2026-12-21T13:56:08.484Z"
   },
   {
     "eventId": 1,
@@ -9247,7 +9247,7 @@
       }
     ],
     "playerCount": 39,
-    "fetchedAt": "2026-12-20T11:29:40.646Z"
+    "fetchedAt": "2026-12-21T13:55:37.015Z"
   },
   {
     "eventId": 1,
@@ -11215,7 +11215,7 @@
       }
     ],
     "playerCount": 40,
-    "fetchedAt": "2026-12-20T11:29:12.275Z"
+    "fetchedAt": "2026-12-21T13:55:06.067Z"
   },
   {
     "eventId": 1,
@@ -13304,7 +13304,7 @@
       }
     ],
     "playerCount": 44,
-    "fetchedAt": "2026-12-20T11:28:42.283Z"
+    "fetchedAt": "2026-12-21T13:54:32.611Z"
   },
   {
     "eventId": 1,
@@ -15301,7 +15301,7 @@
       }
     ],
     "playerCount": 45,
-    "fetchedAt": "2026-12-20T11:28:06.540Z"
+    "fetchedAt": "2026-12-21T13:53:56.764Z"
   },
   {
     "eventId": 1,
@@ -15993,7 +15993,7 @@
       }
     ],
     "playerCount": 42,
-    "fetchedAt": "2026-12-20T11:27:33.104Z"
+    "fetchedAt": "2026-12-21T13:53:18.023Z"
   },
   {
     "eventId": 1,
@@ -18268,7 +18268,7 @@
       }
     ],
     "playerCount": 42,
-    "fetchedAt": "2026-12-20T11:27:00.422Z"
+    "fetchedAt": "2026-12-21T13:52:47.591Z"
   },
   {
     "eventId": 1,
@@ -20834,7 +20834,7 @@
       }
     ],
     "playerCount": 45,
-    "fetchedAt": "2026-12-20T11:26:26.564Z"
+    "fetchedAt": "2026-12-21T13:52:15.216Z"
   },
   {
     "eventId": 1,
@@ -20847,7 +20847,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-20T11:25:54.068Z"
+    "fetchedAt": "2026-12-21T13:51:40.077Z"
   },
   {
     "eventId": 1,
@@ -23511,7 +23511,7 @@
       }
     ],
     "playerCount": 50,
-    "fetchedAt": "2026-12-20T11:25:53.527Z"
+    "fetchedAt": "2026-12-21T13:51:39.495Z"
   },
   {
     "eventId": 1,
@@ -25664,7 +25664,7 @@
       }
     ],
     "playerCount": 47,
-    "fetchedAt": "2026-12-20T11:25:14.668Z"
+    "fetchedAt": "2026-12-21T13:50:59.398Z"
   },
   {
     "eventId": 1,
@@ -28015,7 +28015,7 @@
       }
     ],
     "playerCount": 46,
-    "fetchedAt": "2026-12-20T11:24:34.240Z"
+    "fetchedAt": "2026-12-21T13:50:21.667Z"
   },
   {
     "eventId": 1,
@@ -29862,7 +29862,7 @@
       }
     ],
     "playerCount": 48,
-    "fetchedAt": "2026-12-20T11:23:57.030Z"
+    "fetchedAt": "2026-12-21T13:49:45.829Z"
   },
   {
     "eventId": 1,
@@ -30048,15 +30048,23 @@
         "groupName": "Group 2",
         "groupNumber": 2,
         "withdrawn": false,
-        "played": 1,
-        "wins": 1,
+        "played": 2,
+        "wins": 2,
         "losses": 0,
-        "points": 14,
+        "points": 28,
         "pointsAgainst": null,
         "markers": [
           "win"
         ],
         "matchups": [
+          {
+            "opponentId": 10,
+            "opponentName": "Nicholas Suggit",
+            "outcome": "win",
+            "pointsFor": 14,
+            "pointsAgainst": 1,
+            "scoreText": "14-1"
+          },
           {
             "opponentId": 64,
             "opponentName": "Melwyn Furtado",
@@ -30075,15 +30083,23 @@
         "groupName": "Group 2",
         "groupNumber": 2,
         "withdrawn": false,
-        "played": 1,
+        "played": 2,
         "wins": 1,
-        "losses": 0,
-        "points": 12,
+        "losses": 1,
+        "points": 13,
         "pointsAgainst": null,
         "markers": [
           "win"
         ],
         "matchups": [
+          {
+            "opponentId": 25,
+            "opponentName": "Adam Biswell",
+            "outcome": "loss",
+            "pointsFor": 1,
+            "pointsAgainst": 14,
+            "scoreText": "1-14"
+          },
           {
             "opponentId": 77,
             "opponentName": "Wendy Bignold",
@@ -30665,10 +30681,26 @@
         "pointsAgainst": null,
         "markers": [],
         "matchups": []
+      },
+      {
+        "name": "Maddy Smith",
+        "playerId": 147,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/147/event/1/round/36",
+        "position": 0,
+        "groupName": "Group 5",
+        "groupNumber": 5,
+        "withdrawn": false,
+        "played": 0,
+        "wins": 0,
+        "losses": 0,
+        "points": null,
+        "pointsAgainst": null,
+        "markers": [],
+        "matchups": []
       }
     ],
-    "playerCount": 45,
-    "fetchedAt": "2026-12-20T11:23:17.933Z"
+    "playerCount": 46,
+    "fetchedAt": "2026-12-21T13:49:08.177Z"
   },
   {
     "eventId": 4,
@@ -31537,7 +31569,7 @@
       }
     ],
     "playerCount": 20,
-    "fetchedAt": "2026-12-20T11:34:39.052Z"
+    "fetchedAt": "2026-12-21T14:00:26.771Z"
   },
   {
     "eventId": 4,
@@ -31875,7 +31907,7 @@
       }
     ],
     "playerCount": 20,
-    "fetchedAt": "2026-12-20T11:34:21.588Z"
+    "fetchedAt": "2026-12-21T14:00:07.820Z"
   },
   {
     "eventId": 4,
@@ -32835,7 +32867,7 @@
       }
     ],
     "playerCount": 21,
-    "fetchedAt": "2026-12-20T11:34:07.445Z"
+    "fetchedAt": "2026-12-21T13:59:52.604Z"
   },
   {
     "eventId": 4,
@@ -32848,7 +32880,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-20T11:33:48.672Z"
+    "fetchedAt": "2026-12-21T13:59:35.593Z"
   },
   {
     "eventId": 4,
@@ -33743,7 +33775,7 @@
       }
     ],
     "playerCount": 19,
-    "fetchedAt": "2026-12-20T11:33:48.144Z"
+    "fetchedAt": "2026-12-21T13:59:35.011Z"
   },
   {
     "eventId": 4,
@@ -33756,7 +33788,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-20T11:33:31.014Z"
+    "fetchedAt": "2026-12-21T13:59:19.032Z"
   },
   {
     "eventId": 4,
@@ -33769,7 +33801,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-20T11:33:30.482Z"
+    "fetchedAt": "2026-12-21T13:59:18.455Z"
   },
   {
     "eventId": 4,
@@ -34711,7 +34743,7 @@
       }
     ],
     "playerCount": 17,
-    "fetchedAt": "2026-12-20T11:33:29.949Z"
+    "fetchedAt": "2026-12-21T13:59:17.857Z"
   },
   {
     "eventId": 4,
@@ -35530,7 +35562,7 @@
       }
     ],
     "playerCount": 15,
-    "fetchedAt": "2026-12-20T11:33:15.690Z"
+    "fetchedAt": "2026-12-21T13:59:05.048Z"
   },
   {
     "eventId": 4,
@@ -36301,7 +36333,7 @@
       }
     ],
     "playerCount": 15,
-    "fetchedAt": "2026-12-20T11:33:04.187Z"
+    "fetchedAt": "2026-12-21T13:58:54.096Z"
   },
   {
     "eventId": 4,
@@ -36788,7 +36820,7 @@
       }
     ],
     "playerCount": 12,
-    "fetchedAt": "2026-12-20T11:32:52.886Z"
+    "fetchedAt": "2026-12-21T13:58:41.382Z"
   },
   {
     "eventId": 4,
@@ -36981,6 +37013,6 @@
       }
     ],
     "playerCount": 11,
-    "fetchedAt": "2026-12-20T11:32:41.438Z"
+    "fetchedAt": "2026-12-21T13:58:32.620Z"
   }
 ]
