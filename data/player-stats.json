@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:33:38.406Z",
+  "generatedAt": "2026-12-31T13:51:13.567Z",
   "includedRoundCount": 24,
   "excludedRoundCount": 7,
   "excludedRounds": [
@@ -1110,7 +1110,7 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 5,
+          "position": 6,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -1483,10 +1483,10 @@
           "groupNumber": 5,
           "groupSize": 8,
           "withdrawn": false,
-          "position": 0,
+          "position": 3,
           "wins": 0,
           "losses": 0,
-          "leaguePoints": null,
+          "leaguePoints": 0,
           "leaguePointsAgainst": null,
           "matchups": [],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
@@ -2711,7 +2711,7 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 5,
+          "position": 6,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -5338,14 +5338,14 @@
       "name": "Balli Kang",
       "totalRounds": 1,
       "totalWins": 0,
-      "totalLosses": 0,
-      "winRate": null,
+      "totalLosses": 1,
+      "winRate": 0,
       "promotions": 0,
       "relegations": 0,
       "stayed": 0,
       "bestPosition": {
         "groupNumber": 2,
-        "position": 3,
+        "position": 2,
         "roundId": 35,
         "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues",
         "roundStart": "12 Dec",
@@ -5353,9 +5353,19 @@
         "eventId": 4,
         "eventName": "CLTC Women's Box League"
       },
-      "topOpponents": [],
-      "tennisPointsFor": 0,
-      "tennisPointsAgainst": 0,
+      "topOpponents": [
+        {
+          "opponentId": 147,
+          "opponentName": "Maddy Smith",
+          "played": 1,
+          "wins": 0,
+          "losses": 1,
+          "pointsFor": 6,
+          "pointsAgainst": 9
+        }
+      ],
+      "tennisPointsFor": 6,
+      "tennisPointsAgainst": 9,
       "timeline": [
         {
           "eventId": 4,
@@ -5368,12 +5378,21 @@
           "groupNumber": 2,
           "groupSize": 5,
           "withdrawn": false,
-          "position": 3,
+          "position": 2,
           "wins": 0,
-          "losses": 0,
-          "leaguePoints": 0,
+          "losses": 1,
+          "leaguePoints": 6,
           "leaguePointsAgainst": null,
-          "matchups": [],
+          "matchups": [
+            {
+              "opponentId": 147,
+              "opponentName": "Maddy Smith",
+              "outcome": "loss",
+              "pointsFor": 6,
+              "pointsAgainst": 9,
+              "scoreText": "6-9"
+            }
+          ],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/4/round/35",
           "transition": null,
           "resultCode": "none",
@@ -5814,7 +5833,7 @@
           "groupNumber": 2,
           "groupSize": 5,
           "withdrawn": false,
-          "position": 2,
+          "position": 3,
           "wins": 0,
           "losses": 1,
           "leaguePoints": 5,
@@ -7608,10 +7627,10 @@
           "groupNumber": 5,
           "groupSize": 8,
           "withdrawn": false,
-          "position": 0,
+          "position": 3,
           "wins": 0,
           "losses": 0,
-          "leaguePoints": null,
+          "leaguePoints": 0,
           "leaguePointsAgainst": null,
           "matchups": [],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
@@ -8760,7 +8779,7 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 5,
+          "position": 6,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -10376,10 +10395,10 @@
           "groupNumber": 5,
           "groupSize": 8,
           "withdrawn": false,
-          "position": 0,
+          "position": 3,
           "wins": 0,
           "losses": 0,
-          "leaguePoints": null,
+          "leaguePoints": 0,
           "leaguePointsAgainst": null,
           "matchups": [],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
@@ -10546,11 +10565,11 @@
       "stayed": 7,
       "bestPosition": {
         "groupNumber": 1,
-        "position": 3,
-        "roundId": 36,
-        "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues",
-        "roundStart": "12 Dec",
-        "roundEnd": "7 Mar 2027",
+        "position": 4,
+        "roundId": 1,
+        "roundLabel": "Winter 2022 | CLTC - Box Leagues",
+        "roundStart": "31 Dec 2022",
+        "roundEnd": "16 Apr 2023",
         "eventId": 1,
         "eventName": "CLTC Open Box League"
       },
@@ -11364,7 +11383,7 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 3,
+          "position": 6,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -17248,7 +17267,7 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 3,
+          "position": 6,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -17676,9 +17695,9 @@
       "playerId": 17,
       "name": "Harry Ikin",
       "totalRounds": 16,
-      "totalWins": 29,
+      "totalWins": 30,
       "totalLosses": 40,
-      "winRate": 0.42,
+      "winRate": 0.429,
       "promotions": 5,
       "relegations": 3,
       "stayed": 7,
@@ -17693,6 +17712,15 @@
         "eventName": "CLTC Open Box League"
       },
       "topOpponents": [
+        {
+          "opponentId": 43,
+          "opponentName": "Mark Smith",
+          "played": 6,
+          "wins": 1,
+          "losses": 5,
+          "pointsFor": 36,
+          "pointsAgainst": 54
+        },
         {
           "opponentId": 39,
           "opponentName": "James Karamath",
@@ -17710,19 +17738,10 @@
           "losses": 3,
           "pointsFor": 34,
           "pointsAgainst": 41
-        },
-        {
-          "opponentId": 43,
-          "opponentName": "Mark Smith",
-          "played": 5,
-          "wins": 0,
-          "losses": 5,
-          "pointsFor": 24,
-          "pointsAgainst": 51
         }
       ],
-      "tennisPointsFor": 456,
-      "tennisPointsAgainst": 504,
+      "tennisPointsFor": 468,
+      "tennisPointsAgainst": 507,
       "timeline": [
         {
           "eventId": 1,
@@ -18606,11 +18625,20 @@
           "groupSize": 10,
           "withdrawn": false,
           "position": 3,
-          "wins": 0,
+          "wins": 1,
           "losses": 0,
-          "leaguePoints": 0,
+          "leaguePoints": 12,
           "leaguePointsAgainst": null,
-          "matchups": [],
+          "matchups": [
+            {
+              "opponentId": 43,
+              "opponentName": "Mark Smith",
+              "outcome": "win",
+              "pointsFor": 12,
+              "pointsAgainst": 3,
+              "scoreText": "12-3"
+            }
+          ],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
           "transition": null,
           "resultCode": "none",
@@ -18632,7 +18660,7 @@
       "stayed": 2,
       "bestPosition": {
         "groupNumber": 1,
-        "position": 3,
+        "position": 6,
         "roundId": 36,
         "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues",
         "roundStart": "12 Dec",
@@ -18899,7 +18927,7 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 3,
+          "position": 6,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -19863,7 +19891,7 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 3,
+          "position": 6,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -24151,9 +24179,9 @@
       "playerId": 147,
       "name": "Maddy Smith",
       "totalRounds": 4,
-      "totalWins": 3,
-      "totalLosses": 9,
-      "winRate": 0.25,
+      "totalWins": 4,
+      "totalLosses": 10,
+      "winRate": 0.286,
       "promotions": 1,
       "relegations": 1,
       "stayed": 0,
@@ -24187,17 +24215,17 @@
           "pointsAgainst": 18
         },
         {
-          "opponentId": 140,
-          "opponentName": "Melisa Kulenovic",
+          "opponentId": 276,
+          "opponentName": "Balli Kang",
           "played": 1,
           "wins": 1,
           "losses": 0,
-          "pointsFor": 13,
-          "pointsAgainst": 2
+          "pointsFor": 9,
+          "pointsAgainst": 6
         }
       ],
-      "tennisPointsFor": 69,
-      "tennisPointsAgainst": 100,
+      "tennisPointsFor": 81,
+      "tennisPointsAgainst": 118,
       "timeline": [
         {
           "eventId": 1,
@@ -24210,12 +24238,21 @@
           "groupNumber": 5,
           "groupSize": 8,
           "withdrawn": false,
-          "position": 0,
+          "position": 2,
           "wins": 0,
-          "losses": 0,
-          "leaguePoints": null,
+          "losses": 1,
+          "leaguePoints": 3,
           "leaguePointsAgainst": null,
-          "matchups": [],
+          "matchups": [
+            {
+              "opponentId": 108,
+              "opponentName": "Stephen Power",
+              "outcome": "loss",
+              "pointsFor": 3,
+              "pointsAgainst": 12,
+              "scoreText": "3-12"
+            }
+          ],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
           "transition": null,
           "resultCode": "none",
@@ -24362,11 +24399,19 @@
           "groupSize": 5,
           "withdrawn": false,
           "position": 1,
-          "wins": 1,
+          "wins": 2,
           "losses": 0,
-          "leaguePoints": 10,
+          "leaguePoints": 19,
           "leaguePointsAgainst": null,
           "matchups": [
+            {
+              "opponentId": 276,
+              "opponentName": "Balli Kang",
+              "outcome": "win",
+              "pointsFor": 9,
+              "pointsAgainst": 6,
+              "scoreText": "9-6"
+            },
             {
               "opponentId": 95,
               "opponentName": "Bethan Jones",
@@ -24771,19 +24816,19 @@
       "playerId": 43,
       "name": "Mark Smith",
       "totalRounds": 13,
-      "totalWins": 38,
-      "totalLosses": 13,
-      "winRate": 0.745,
+      "totalWins": 39,
+      "totalLosses": 14,
+      "winRate": 0.736,
       "promotions": 1,
       "relegations": 1,
       "stayed": 10,
       "bestPosition": {
         "groupNumber": 1,
-        "position": 2,
-        "roundId": 6,
-        "roundLabel": "Winter 2024 | CLTC - Box Leagues",
-        "roundStart": "1 Jan 2024",
-        "roundEnd": "1 Apr 2024",
+        "position": 1,
+        "roundId": 36,
+        "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues",
+        "roundStart": "12 Dec",
+        "roundEnd": "7 Mar 2027",
         "eventId": 1,
         "eventName": "CLTC Open Box League"
       },
@@ -24800,11 +24845,11 @@
         {
           "opponentId": 17,
           "opponentName": "Harry Ikin",
-          "played": 5,
+          "played": 6,
           "wins": 5,
-          "losses": 0,
-          "pointsFor": 51,
-          "pointsAgainst": 24
+          "losses": 1,
+          "pointsFor": 54,
+          "pointsAgainst": 36
         },
         {
           "opponentId": 25,
@@ -24816,8 +24861,8 @@
           "pointsAgainst": 36
         }
       ],
-      "tennisPointsFor": 467,
-      "tennisPointsAgainst": 298,
+      "tennisPointsFor": 481,
+      "tennisPointsAgainst": 314,
       "timeline": [
         {
           "eventId": 1,
@@ -25526,17 +25571,34 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 3,
-          "wins": 0,
-          "losses": 0,
-          "leaguePoints": 0,
+          "position": 1,
+          "wins": 1,
+          "losses": 1,
+          "leaguePoints": 14,
           "leaguePointsAgainst": null,
-          "matchups": [],
+          "matchups": [
+            {
+              "opponentId": 50,
+              "opponentName": "Nicolas Mayorga",
+              "outcome": "win",
+              "pointsFor": 11,
+              "pointsAgainst": 4,
+              "scoreText": "11-4"
+            },
+            {
+              "opponentId": 17,
+              "opponentName": "Harry Ikin",
+              "outcome": "loss",
+              "pointsFor": 3,
+              "pointsAgainst": 12,
+              "scoreText": "3-12"
+            }
+          ],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
           "transition": null,
-          "resultCode": "none",
-          "resultLabel": "-",
-          "resultClass": "result-none"
+          "resultCode": "league-champion",
+          "resultLabel": "🏆 League Champion",
+          "resultClass": "result-overall-champion"
         }
       ]
     },
@@ -26569,11 +26631,11 @@
       "stayed": 8,
       "bestPosition": {
         "groupNumber": 1,
-        "position": 1,
-        "roundId": 36,
-        "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues",
-        "roundStart": "12 Dec",
-        "roundEnd": "7 Mar 2027",
+        "position": 2,
+        "roundId": 3,
+        "roundLabel": "Summer 2023 | CLTC - Box Leagues",
+        "roundStart": "1 Jul 2023",
+        "roundEnd": "30 Sep 2023",
         "eventId": 1,
         "eventName": "CLTC Open Box League"
       },
@@ -26988,7 +27050,7 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 1,
+          "position": 2,
           "wins": 1,
           "losses": 0,
           "leaguePoints": 13,
@@ -27005,9 +27067,9 @@
           ],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
           "transition": null,
-          "resultCode": "league-champion",
-          "resultLabel": "🏆 League Champion",
-          "resultClass": "result-overall-champion"
+          "resultCode": "none",
+          "resultLabel": "-",
+          "resultClass": "result-none"
         }
       ]
     },
@@ -28347,7 +28409,7 @@
           "groupNumber": 2,
           "groupSize": 5,
           "withdrawn": false,
-          "position": 3,
+          "position": 4,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -29169,7 +29231,7 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 4,
+          "position": 5,
           "wins": 0,
           "losses": 1,
           "leaguePoints": 1,
@@ -29383,11 +29445,11 @@
       "stayed": 5,
       "bestPosition": {
         "groupNumber": 1,
-        "position": 3,
-        "roundId": 36,
-        "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues",
-        "roundStart": "12 Dec",
-        "roundEnd": "7 Mar 2027",
+        "position": 4,
+        "roundId": 28,
+        "roundLabel": "The Great Spring Scramble - 2026 | CLTC - Box Leagues",
+        "roundStart": "3 Mar",
+        "roundEnd": "31 May",
         "eventId": 1,
         "eventName": "CLTC Open Box League"
       },
@@ -30041,7 +30103,7 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 3,
+          "position": 6,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -30440,8 +30502,8 @@
       "name": "Nicholas Suggit",
       "totalRounds": 15,
       "totalWins": 32,
-      "totalLosses": 30,
-      "winRate": 0.516,
+      "totalLosses": 31,
+      "winRate": 0.508,
       "promotions": 3,
       "relegations": 2,
       "stayed": 9,
@@ -30484,8 +30546,8 @@
           "pointsAgainst": 17
         }
       ],
-      "tennisPointsFor": 471,
-      "tennisPointsAgainst": 447,
+      "tennisPointsFor": 476,
+      "tennisPointsAgainst": 457,
       "timeline": [
         {
           "eventId": 1,
@@ -31306,10 +31368,18 @@
           "withdrawn": false,
           "position": 2,
           "wins": 1,
-          "losses": 1,
-          "leaguePoints": 13,
+          "losses": 2,
+          "leaguePoints": 18,
           "leaguePointsAgainst": null,
           "matchups": [
+            {
+              "opponentId": 42,
+              "opponentName": "Oscar Williamson",
+              "outcome": "loss",
+              "pointsFor": 5,
+              "pointsAgainst": 10,
+              "scoreText": "5-10"
+            },
             {
               "opponentId": 25,
               "opponentName": "Adam Biswell",
@@ -31410,14 +31480,14 @@
       "name": "Nicolas Mayorga",
       "totalRounds": 3,
       "totalWins": 9,
-      "totalLosses": 4,
-      "winRate": 0.692,
+      "totalLosses": 5,
+      "winRate": 0.643,
       "promotions": 1,
       "relegations": 0,
       "stayed": 1,
       "bestPosition": {
         "groupNumber": 1,
-        "position": 3,
+        "position": 4,
         "roundId": 36,
         "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues",
         "roundStart": "12 Dec",
@@ -31454,8 +31524,8 @@
           "pointsAgainst": 2
         }
       ],
-      "tennisPointsFor": 116,
-      "tennisPointsAgainst": 79,
+      "tennisPointsFor": 120,
+      "tennisPointsAgainst": 90,
       "timeline": [
         {
           "eventId": 1,
@@ -31620,12 +31690,21 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 3,
+          "position": 4,
           "wins": 0,
-          "losses": 0,
-          "leaguePoints": 0,
+          "losses": 1,
+          "leaguePoints": 4,
           "leaguePointsAgainst": null,
-          "matchups": [],
+          "matchups": [
+            {
+              "opponentId": 43,
+              "opponentName": "Mark Smith",
+              "outcome": "loss",
+              "pointsFor": 4,
+              "pointsAgainst": 11,
+              "scoreText": "4-11"
+            }
+          ],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
           "transition": null,
           "resultCode": "none",
@@ -34132,9 +34211,9 @@
       "playerId": 42,
       "name": "Oscar Williamson",
       "totalRounds": 9,
-      "totalWins": 10,
+      "totalWins": 11,
       "totalLosses": 17,
-      "winRate": 0.37,
+      "winRate": 0.393,
       "promotions": 3,
       "relegations": 2,
       "stayed": 3,
@@ -34159,6 +34238,15 @@
           "pointsAgainst": 13
         },
         {
+          "opponentId": 10,
+          "opponentName": "Nicholas Suggit",
+          "played": 2,
+          "wins": 2,
+          "losses": 0,
+          "pointsFor": 18,
+          "pointsAgainst": 12
+        },
+        {
           "opponentId": 77,
           "opponentName": "Wendy Bignold",
           "played": 2,
@@ -34166,19 +34254,10 @@
           "losses": 0,
           "pointsFor": 22,
           "pointsAgainst": 8
-        },
-        {
-          "opponentId": 20,
-          "opponentName": "Alasdair McCall",
-          "played": 2,
-          "wins": 1,
-          "losses": 1,
-          "pointsFor": 16,
-          "pointsAgainst": 14
         }
       ],
-      "tennisPointsFor": 187,
-      "tennisPointsAgainst": 218,
+      "tennisPointsFor": 197,
+      "tennisPointsAgainst": 223,
       "timeline": [
         {
           "eventId": 1,
@@ -34599,12 +34678,21 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 5,
-          "wins": 0,
+          "position": 3,
+          "wins": 1,
           "losses": 0,
-          "leaguePoints": 0,
+          "leaguePoints": 10,
           "leaguePointsAgainst": null,
-          "matchups": [],
+          "matchups": [
+            {
+              "opponentId": 10,
+              "opponentName": "Nicholas Suggit",
+              "outcome": "win",
+              "pointsFor": 10,
+              "pointsAgainst": 5,
+              "scoreText": "10-5"
+            }
+          ],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
           "transition": null,
           "resultCode": "none",
@@ -34676,7 +34764,7 @@
       "stayed": 1,
       "bestPosition": {
         "groupNumber": 5,
-        "position": 0,
+        "position": 3,
         "roundId": 36,
         "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues",
         "roundStart": "12 Dec",
@@ -34741,10 +34829,10 @@
           "groupNumber": 5,
           "groupSize": 8,
           "withdrawn": false,
-          "position": 0,
+          "position": 3,
           "wins": 0,
           "losses": 0,
-          "leaguePoints": null,
+          "leaguePoints": 0,
           "leaguePointsAgainst": null,
           "matchups": [],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
@@ -35010,10 +35098,10 @@
           "groupNumber": 5,
           "groupSize": 8,
           "withdrawn": false,
-          "position": 0,
+          "position": 3,
           "wins": 0,
           "losses": 0,
-          "leaguePoints": null,
+          "leaguePoints": 0,
           "leaguePointsAgainst": null,
           "matchups": [],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
@@ -38323,7 +38411,7 @@
           "groupNumber": 2,
           "groupSize": 5,
           "withdrawn": false,
-          "position": 3,
+          "position": 4,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -39390,7 +39478,7 @@
       "stayed": 2,
       "bestPosition": {
         "groupNumber": 1,
-        "position": 2,
+        "position": 5,
         "roundId": 36,
         "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues",
         "roundStart": "12 Dec",
@@ -39879,7 +39967,7 @@
           "groupNumber": 1,
           "groupSize": 10,
           "withdrawn": false,
-          "position": 2,
+          "position": 5,
           "wins": 0,
           "losses": 1,
           "leaguePoints": 2,
@@ -40042,9 +40130,9 @@
       "playerId": 108,
       "name": "Stephen Power",
       "totalRounds": 6,
-      "totalWins": 4,
+      "totalWins": 5,
       "totalLosses": 19,
-      "winRate": 0.174,
+      "winRate": 0.208,
       "promotions": 2,
       "relegations": 2,
       "stayed": 1,
@@ -40087,8 +40175,8 @@
           "pointsAgainst": 17
         }
       ],
-      "tennisPointsFor": 108,
-      "tennisPointsAgainst": 237,
+      "tennisPointsFor": 120,
+      "tennisPointsAgainst": 240,
       "timeline": [
         {
           "eventId": 1,
@@ -40405,17 +40493,26 @@
           "groupNumber": 5,
           "groupSize": 8,
           "withdrawn": false,
-          "position": 0,
-          "wins": 0,
+          "position": 1,
+          "wins": 1,
           "losses": 0,
-          "leaguePoints": null,
+          "leaguePoints": 12,
           "leaguePointsAgainst": null,
-          "matchups": [],
+          "matchups": [
+            {
+              "opponentId": 147,
+              "opponentName": "Maddy Smith",
+              "outcome": "win",
+              "pointsFor": 12,
+              "pointsAgainst": 3,
+              "scoreText": "12-3"
+            }
+          ],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
           "transition": null,
-          "resultCode": "none",
-          "resultLabel": "-",
-          "resultClass": "result-none"
+          "resultCode": "box-champ",
+          "resultLabel": "🥇 Box Champ",
+          "resultClass": "result-box-champ"
         }
       ]
     },
@@ -41894,7 +41991,7 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 5,
+          "position": 6,
           "wins": 0,
           "losses": 0,
           "leaguePoints": 0,
@@ -42086,7 +42183,7 @@
       "stayed": 0,
       "bestPosition": {
         "groupNumber": 5,
-        "position": 0,
+        "position": 3,
         "roundId": 36,
         "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues",
         "roundStart": "12 Dec",
@@ -42095,8 +42192,8 @@
         "eventName": "CLTC Open Box League"
       },
       "topOpponents": [],
-      "tennisPointsFor": null,
-      "tennisPointsAgainst": null,
+      "tennisPointsFor": 0,
+      "tennisPointsAgainst": 0,
       "timeline": [
         {
           "eventId": 1,
@@ -42109,10 +42206,10 @@
           "groupNumber": 5,
           "groupSize": 8,
           "withdrawn": false,
-          "position": 0,
+          "position": 3,
           "wins": 0,
           "losses": 0,
-          "leaguePoints": null,
+          "leaguePoints": 0,
           "leaguePointsAgainst": null,
           "matchups": [],
           "sourceUrl": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
@@ -43911,7 +44008,7 @@
           "groupNumber": 2,
           "groupSize": 9,
           "withdrawn": false,
-          "position": 3,
+          "position": 4,
           "wins": 0,
           "losses": 1,
           "leaguePoints": 3,
