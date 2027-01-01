@@ -1325,7 +1325,7 @@
       }
     ],
     "playerCount": 27,
-    "fetchedAt": "2026-12-31T13:49:10.693Z"
+    "fetchedAt": "2027-01-01T14:18:52.416Z"
   },
   {
     "eventId": 1,
@@ -3072,7 +3072,7 @@
       }
     ],
     "playerCount": 34,
-    "fetchedAt": "2026-12-31T13:48:50.994Z"
+    "fetchedAt": "2027-01-01T14:18:31.817Z"
   },
   {
     "eventId": 1,
@@ -4188,7 +4188,7 @@
       }
     ],
     "playerCount": 35,
-    "fetchedAt": "2026-12-31T13:48:22.794Z"
+    "fetchedAt": "2027-01-01T14:18:06.646Z"
   },
   {
     "eventId": 1,
@@ -5394,7 +5394,7 @@
       }
     ],
     "playerCount": 37,
-    "fetchedAt": "2026-12-31T13:47:57.066Z"
+    "fetchedAt": "2027-01-01T14:17:39.929Z"
   },
   {
     "eventId": 1,
@@ -6855,7 +6855,7 @@
       }
     ],
     "playerCount": 39,
-    "fetchedAt": "2026-12-31T13:47:28.303Z"
+    "fetchedAt": "2027-01-01T14:17:11.997Z"
   },
   {
     "eventId": 1,
@@ -7515,7 +7515,7 @@
       }
     ],
     "playerCount": 40,
-    "fetchedAt": "2026-12-31T13:46:56.538Z"
+    "fetchedAt": "2027-01-01T14:16:42.720Z"
   },
   {
     "eventId": 1,
@@ -9247,7 +9247,7 @@
       }
     ],
     "playerCount": 39,
-    "fetchedAt": "2026-12-31T13:46:28.024Z"
+    "fetchedAt": "2027-01-01T14:16:14.028Z"
   },
   {
     "eventId": 1,
@@ -11215,7 +11215,7 @@
       }
     ],
     "playerCount": 40,
-    "fetchedAt": "2026-12-31T13:45:59.730Z"
+    "fetchedAt": "2027-01-01T14:15:46.709Z"
   },
   {
     "eventId": 1,
@@ -13304,7 +13304,7 @@
       }
     ],
     "playerCount": 44,
-    "fetchedAt": "2026-12-31T13:45:28.987Z"
+    "fetchedAt": "2027-01-01T14:15:17.359Z"
   },
   {
     "eventId": 1,
@@ -15301,7 +15301,7 @@
       }
     ],
     "playerCount": 45,
-    "fetchedAt": "2026-12-31T13:44:54.244Z"
+    "fetchedAt": "2027-01-01T14:14:44.864Z"
   },
   {
     "eventId": 1,
@@ -15993,7 +15993,7 @@
       }
     ],
     "playerCount": 42,
-    "fetchedAt": "2026-12-31T13:44:20.014Z"
+    "fetchedAt": "2027-01-01T14:14:10.451Z"
   },
   {
     "eventId": 1,
@@ -18268,7 +18268,7 @@
       }
     ],
     "playerCount": 42,
-    "fetchedAt": "2026-12-31T13:43:50.747Z"
+    "fetchedAt": "2027-01-01T14:13:37.732Z"
   },
   {
     "eventId": 1,
@@ -20834,7 +20834,7 @@
       }
     ],
     "playerCount": 45,
-    "fetchedAt": "2026-12-31T13:43:18.364Z"
+    "fetchedAt": "2027-01-01T14:13:08.436Z"
   },
   {
     "eventId": 1,
@@ -20847,7 +20847,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-31T13:42:44.190Z"
+    "fetchedAt": "2027-01-01T14:12:36.113Z"
   },
   {
     "eventId": 1,
@@ -20855,7 +20855,7 @@
     "roundId": 25,
     "roundLabel": "Ice Ice Aces 2025/26 | CLTC - Box Leagues | LTA - Tennis for Britain",
     "roundStart": "7 Nov 2025",
-    "roundEnd": "1 Mar",
+    "roundEnd": "1 Mar 2026",
     "url": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/25",
     "groupContentUrls": [
       "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/25/GetGroupContent?drawID=89&pageNum=1",
@@ -23511,15 +23511,15 @@
       }
     ],
     "playerCount": 50,
-    "fetchedAt": "2026-12-31T13:42:43.572Z"
+    "fetchedAt": "2027-01-01T14:12:35.571Z"
   },
   {
     "eventId": 1,
     "eventName": "CLTC Open Box League",
     "roundId": 28,
     "roundLabel": "The Great Spring Scramble - 2026 | CLTC - Box Leagues | LTA - Tennis for Britain",
-    "roundStart": "3 Mar",
-    "roundEnd": "31 May",
+    "roundStart": "3 Mar 2026",
+    "roundEnd": "31 May 2026",
     "url": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/28",
     "groupContentUrls": [
       "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/28/GetGroupContent?drawID=102&pageNum=1",
@@ -25664,15 +25664,15 @@
       }
     ],
     "playerCount": 47,
-    "fetchedAt": "2026-12-31T13:42:05.507Z"
+    "fetchedAt": "2027-01-01T14:11:56.830Z"
   },
   {
     "eventId": 1,
     "eventName": "CLTC Open Box League",
     "roundId": 31,
     "roundLabel": "Strawberries & Screamers - Summer 2026 | CLTC - Box Leagues | LTA - Tennis for Britain",
-    "roundStart": "5 Jun",
-    "roundEnd": "6 Sep",
+    "roundStart": "5 Jun 2026",
+    "roundEnd": "6 Sep 2026",
     "url": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/31",
     "groupContentUrls": [
       "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/31/GetGroupContent?drawID=111&pageNum=1",
@@ -28015,15 +28015,15 @@
       }
     ],
     "playerCount": 46,
-    "fetchedAt": "2026-12-31T13:41:31.973Z"
+    "fetchedAt": "2027-01-01T14:11:18.806Z"
   },
   {
     "eventId": 1,
     "eventName": "CLTC Open Box League",
     "roundId": 32,
     "roundLabel": "Autumn 2026 - All The Leaves Are Brown | CLTC - Box Leagues | LTA - Tennis for Britain",
-    "roundStart": "8 Sep",
-    "roundEnd": "6 Dec",
+    "roundStart": "8 Sep 2026",
+    "roundEnd": "6 Dec 2026",
     "url": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/32",
     "groupContentUrls": [
       "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/32/GetGroupContent?drawID=116&pageNum=1",
@@ -29862,15 +29862,15 @@
       }
     ],
     "playerCount": 48,
-    "fetchedAt": "2026-12-31T13:40:56.359Z"
+    "fetchedAt": "2027-01-01T14:10:44.161Z"
   },
   {
     "eventId": 1,
     "eventName": "CLTC Open Box League",
     "roundId": 36,
     "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues | LTA - Tennis for Britain",
-    "roundStart": "12 Dec",
-    "roundEnd": "7 Mar 2027",
+    "roundStart": "12 Dec 2026",
+    "roundEnd": "7 Mar",
     "url": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36",
     "groupContentUrls": [
       "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/1/round/36/GetGroupContent?drawID=127&pageNum=1",
@@ -29889,9 +29889,9 @@
         "groupNumber": 1,
         "withdrawn": false,
         "played": 2,
-        "wins": 1,
-        "losses": 1,
-        "points": 14,
+        "wins": 2,
+        "losses": 0,
+        "points": 23,
         "pointsAgainst": null,
         "markers": [
           "win"
@@ -29908,10 +29908,10 @@
           {
             "opponentId": 17,
             "opponentName": "Harry Ikin",
-            "outcome": "loss",
-            "pointsFor": 3,
-            "pointsAgainst": 12,
-            "scoreText": "3-12"
+            "outcome": "win",
+            "pointsFor": 12,
+            "pointsAgainst": 3,
+            "scoreText": "12-3"
           }
         ]
       },
@@ -29943,37 +29943,10 @@
         ]
       },
       {
-        "name": "Harry Ikin",
-        "playerId": 17,
-        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/17/event/1/round/36",
-        "position": 3,
-        "groupName": "Group 1",
-        "groupNumber": 1,
-        "withdrawn": false,
-        "played": 1,
-        "wins": 1,
-        "losses": 0,
-        "points": 12,
-        "pointsAgainst": null,
-        "markers": [
-          "win"
-        ],
-        "matchups": [
-          {
-            "opponentId": 43,
-            "opponentName": "Mark Smith",
-            "outcome": "win",
-            "pointsFor": 12,
-            "pointsAgainst": 3,
-            "scoreText": "12-3"
-          }
-        ]
-      },
-      {
         "name": "Nicolas Mayorga",
         "playerId": 50,
         "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/50/event/1/round/36",
-        "position": 4,
+        "position": 3,
         "groupName": "Group 1",
         "groupNumber": 1,
         "withdrawn": false,
@@ -29993,6 +29966,33 @@
             "pointsFor": 4,
             "pointsAgainst": 11,
             "scoreText": "4-11"
+          }
+        ]
+      },
+      {
+        "name": "Harry Ikin",
+        "playerId": 17,
+        "playerUrlPath": "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/player/17/event/1/round/36",
+        "position": 4,
+        "groupName": "Group 1",
+        "groupNumber": 1,
+        "withdrawn": false,
+        "played": 1,
+        "wins": 0,
+        "losses": 1,
+        "points": 3,
+        "pointsAgainst": null,
+        "markers": [
+          "loss"
+        ],
+        "matchups": [
+          {
+            "opponentId": 43,
+            "opponentName": "Mark Smith",
+            "outcome": "loss",
+            "pointsFor": 3,
+            "pointsAgainst": 12,
+            "scoreText": "3-12"
           }
         ]
       },
@@ -30804,7 +30804,7 @@
       }
     ],
     "playerCount": 46,
-    "fetchedAt": "2026-12-31T13:40:17.823Z"
+    "fetchedAt": "2027-01-01T14:10:09.592Z"
   },
   {
     "eventId": 4,
@@ -31673,7 +31673,7 @@
       }
     ],
     "playerCount": 20,
-    "fetchedAt": "2026-12-31T13:51:13.297Z"
+    "fetchedAt": "2027-01-01T14:20:56.846Z"
   },
   {
     "eventId": 4,
@@ -32011,7 +32011,7 @@
       }
     ],
     "playerCount": 20,
-    "fetchedAt": "2026-12-31T13:50:57.406Z"
+    "fetchedAt": "2027-01-01T14:20:40.754Z"
   },
   {
     "eventId": 4,
@@ -32971,7 +32971,7 @@
       }
     ],
     "playerCount": 21,
-    "fetchedAt": "2026-12-31T13:50:42.302Z"
+    "fetchedAt": "2027-01-01T14:20:25.399Z"
   },
   {
     "eventId": 4,
@@ -32984,7 +32984,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-31T13:50:27.017Z"
+    "fetchedAt": "2027-01-01T14:20:08.881Z"
   },
   {
     "eventId": 4,
@@ -33879,7 +33879,7 @@
       }
     ],
     "playerCount": 19,
-    "fetchedAt": "2026-12-31T13:50:26.405Z"
+    "fetchedAt": "2027-01-01T14:20:08.353Z"
   },
   {
     "eventId": 4,
@@ -33892,7 +33892,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-31T13:50:10.491Z"
+    "fetchedAt": "2027-01-01T14:19:53.937Z"
   },
   {
     "eventId": 4,
@@ -33905,7 +33905,7 @@
     "groupContentUrls": [],
     "players": [],
     "playerCount": 0,
-    "fetchedAt": "2026-12-31T13:50:09.884Z"
+    "fetchedAt": "2027-01-01T14:19:53.416Z"
   },
   {
     "eventId": 4,
@@ -33913,7 +33913,7 @@
     "roundId": 26,
     "roundLabel": "Ice Ice Aces 2025/26 | CLTC - Box Leagues | LTA - Tennis for Britain",
     "roundStart": "6 Nov 2025",
-    "roundEnd": "1 Mar",
+    "roundEnd": "1 Mar 2026",
     "url": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/4/round/26",
     "groupContentUrls": [
       "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/4/round/26/GetGroupContent?drawID=95&pageNum=1",
@@ -34847,15 +34847,15 @@
       }
     ],
     "playerCount": 17,
-    "fetchedAt": "2026-12-31T13:50:09.269Z"
+    "fetchedAt": "2027-01-01T14:19:52.890Z"
   },
   {
     "eventId": 4,
     "eventName": "CLTC Women's Box League",
     "roundId": 29,
     "roundLabel": "The Great Spring Scramble - 2026 | CLTC - Box Leagues | LTA - Tennis for Britain",
-    "roundStart": "4 Mar",
-    "roundEnd": "31 May",
+    "roundStart": "4 Mar 2026",
+    "roundEnd": "31 May 2026",
     "url": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/4/round/29",
     "groupContentUrls": [
       "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/4/round/29/GetGroupContent?drawID=107&pageNum=1",
@@ -35666,15 +35666,15 @@
       }
     ],
     "playerCount": 15,
-    "fetchedAt": "2026-12-31T13:49:57.220Z"
+    "fetchedAt": "2027-01-01T14:19:38.008Z"
   },
   {
     "eventId": 4,
     "eventName": "CLTC Women's Box League",
     "roundId": 30,
     "roundLabel": "Strawberries & Screamers - Summer 2026 | CLTC - Box Leagues | LTA - Tennis for Britain",
-    "roundStart": "4 Jun",
-    "roundEnd": "6 Sep",
+    "roundStart": "4 Jun 2026",
+    "roundEnd": "6 Sep 2026",
     "url": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/4/round/30",
     "groupContentUrls": [
       "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/4/round/30/GetGroupContent?drawID=109&pageNum=1",
@@ -36437,15 +36437,15 @@
       }
     ],
     "playerCount": 15,
-    "fetchedAt": "2026-12-31T13:49:46.521Z"
+    "fetchedAt": "2027-01-01T14:19:26.036Z"
   },
   {
     "eventId": 4,
     "eventName": "CLTC Women's Box League",
     "roundId": 33,
     "roundLabel": "Autumn 2026 - All The Leaves Are Brown | CLTC - Box Leagues | LTA - Tennis for Britain",
-    "roundStart": "8 Sep",
-    "roundEnd": "6 Dec",
+    "roundStart": "8 Sep 2026",
+    "roundEnd": "6 Dec 2026",
     "url": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/4/round/33",
     "groupContentUrls": [
       "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/4/round/33/GetGroupContent?drawID=122&pageNum=1",
@@ -36924,15 +36924,15 @@
       }
     ],
     "playerCount": 12,
-    "fetchedAt": "2026-12-31T13:49:35.224Z"
+    "fetchedAt": "2027-01-01T14:19:15.070Z"
   },
   {
     "eventId": 4,
     "eventName": "CLTC Women's Box League",
     "roundId": 35,
     "roundLabel": "Winter Wonderland 26/27 | CLTC - Box Leagues | LTA - Tennis for Britain",
-    "roundStart": "12 Dec",
-    "roundEnd": "7 Mar 2027",
+    "roundStart": "12 Dec 2026",
+    "roundEnd": "7 Mar",
     "url": "https://competitions.lta.org.uk/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/4/round/35",
     "groupContentUrls": [
       "/box-ladder/cd5ce09a-bde8-474b-8db2-2592e508fc22/event/4/round/35/GetGroupContent?drawID=126&pageNum=1",
@@ -37158,6 +37158,6 @@
       }
     ],
     "playerCount": 11,
-    "fetchedAt": "2026-12-31T13:49:26.193Z"
+    "fetchedAt": "2027-01-01T14:19:04.739Z"
   }
 ]
